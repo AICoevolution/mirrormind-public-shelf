@@ -1,0 +1,2860 @@
+{
+  "schema": "frame_verifier_request.v1",
+  "piece_id": "mendelssohn_sww_13_the_evening_star",
+  "edition_id": "schirmer-1915-plate25496-op38no1-dbed171b510c",
+  "created_utc": "2026-11-03T15:19:05.298483+00:00",
+  "authority": "print_only",
+  "source_blindness": {
+    "reader_claims_exposed": false,
+    "candidate_exposed": false,
+    "model_disagreements_exposed": false,
+    "semantic_omr_content_exposed": false,
+    "non_authoritative_geometry_exposed": true
+  },
+  "task": "Challenge the proposed physical frame against the printed pixels. Count every visible barline; verify every pickup/partial, repeat, ending, route mark, special/final barline, meter/key/clef transition and crop boundary. Classify every printed region NORMAL or NOTEWORTHY and state every noteworthy feature in plain musical language for the annotated system report. Use each full-page red crop-boundary overlay to prove that no musical ink is excluded.",
+  "inputs": {
+    "config": {
+      "path": "config.json",
+      "sha256": "1eb55cf957e9539de9baf5a8aaa29a822eb65d7a7f615b790ad2ba6fff1bf1f3"
+    },
+    "printed_source": {
+      "path": "source/printed_source.pdf",
+      "sha256": "dbed171b510cb58c6d3fdcff1eb8ba0d3c40a01c153f7005037b0ffbb025d645"
+    },
+    "pages": {
+      "path": "source_crops/pages.json",
+      "sha256": "f53158aaca9ed5133c935dd77a508a6b33415ebdaefb0678e4d507fe50eb302a"
+    },
+    "physical_score_lock": {
+      "path": "physical_score_lock.json",
+      "sha256": "e780e02c9a09b3920d905284916e8dbe41381832ca57d5ecd3a04eb6ccc47294"
+    },
+    "reviewer_phase1_frame_lock": {
+      "path": "reviewer_phase1_frame_lock.json",
+      "sha256": "46090c9beabb5f32fe30b8f19d2047a39bf5f7db0af9959dc1cee17e2f73f0b8"
+    },
+    "frame_visual_verification": {
+      "path": "frame_visual_verification.json",
+      "sha256": "790f3e2d911651855a065d673634af42f2f2a0cc6ee5737439bbff8cae47ad1e"
+    },
+    "page_frame_validation": {
+      "path": "source_crops/page_frame_validation.json",
+      "sha256": "73497f2d3d82e4977db8cb415937e6a430d991481e0e723ae1dd2e88586301b8"
+    },
+    "crop_validation": {
+      "path": "source_crops/crop_validation.json",
+      "sha256": "35e19234793bdc7d4ea8bc4f0f170e6e84c45dfa5634d0aedee9d86e177f7ef1"
+    },
+    "edition_session": {
+      "path": "edition_session.json",
+      "sha256": "a8b088497d776913311b30cf828840eac29b8fa490542bc5fe259791ee78e1e8"
+    },
+    "geometry_manifest": {
+      "path": "frame_geometry/manifest.json",
+      "sha256": "0c708c330aefc7eec4c3e6cd2eb529e14e43c0b0ff301232385a8194e29af4be"
+    },
+    "geometry_system_01_skeleton": {
+      "path": "frame_geometry/system_01_skeleton.png",
+      "sha256": "10f481d207cf496b4a0c2eaaf5238e0d8e6746ac4d9e6aae6b8a4b461033f85f"
+    },
+    "geometry_system_01_geometry_evidence": {
+      "path": "frame_geometry/system_01_geometry.png",
+      "sha256": "0c7d8127c366866459e1cf4caea44a44018f15db42e83dd3bc1e50476463f25f"
+    },
+    "geometry_system_01_comparison": {
+      "path": "frame_geometry/system_01_comparison.png",
+      "sha256": "afbcd79ea497a0646e0a089de1e163df7ee78eb53529e83b284df4b4966674a6"
+    },
+    "geometry_system_02_skeleton": {
+      "path": "frame_geometry/system_02_skeleton.png",
+      "sha256": "7e639d16ed6909f3ca1c1e5f9f3305a70b4109c6b35c7a34d3caae7f22b06c17"
+    },
+    "geometry_system_02_geometry_evidence": {
+      "path": "frame_geometry/system_02_geometry.png",
+      "sha256": "2e9b4a966bd11d9d31bb13400a4873a8eaf0de216fd1b0d9487c30c74a72c88d"
+    },
+    "geometry_system_02_comparison": {
+      "path": "frame_geometry/system_02_comparison.png",
+      "sha256": "893e57077dd54f87b1b596226cdb248dc85a0930f2c2538c7e5601dd356271de"
+    },
+    "geometry_system_03_skeleton": {
+      "path": "frame_geometry/system_03_skeleton.png",
+      "sha256": "04fc261dcb8d3f6218b9b5ddaab7e600245ecef85ffc3b9dd235bd606d28d8d9"
+    },
+    "geometry_system_03_geometry_evidence": {
+      "path": "frame_geometry/system_03_geometry.png",
+      "sha256": "79b99b1faf880f0b350e249cfec63247f00ba31116a7a8c7994d0a626de9c900"
+    },
+    "geometry_system_03_comparison": {
+      "path": "frame_geometry/system_03_comparison.png",
+      "sha256": "14eba085ec2b916c71adc55488c49725898dd88841a21c4cf676e215aa8f3147"
+    },
+    "geometry_system_04_skeleton": {
+      "path": "frame_geometry/system_04_skeleton.png",
+      "sha256": "1a64878a7c9446efe419fe99d5eadcabe10c18d253ef72548b7c4feb1251f653"
+    },
+    "geometry_system_04_geometry_evidence": {
+      "path": "frame_geometry/system_04_geometry.png",
+      "sha256": "aaaff53db87eb78b0562c615340fc1a2f0be9f1fbfefe2b2d93b3b3871725142"
+    },
+    "geometry_system_04_comparison": {
+      "path": "frame_geometry/system_04_comparison.png",
+      "sha256": "eda30439dc82603dde8b1283f213fe3955dc49a6840c33a5b27b4b7ba61411b9"
+    },
+    "geometry_system_05_skeleton": {
+      "path": "frame_geometry/system_05_skeleton.png",
+      "sha256": "8997bf10c897ae7e35aea8fd3499f88b339f3a524c011708bdc110d6dc39de74"
+    },
+    "geometry_system_05_geometry_evidence": {
+      "path": "frame_geometry/system_05_geometry.png",
+      "sha256": "8e2dddcea02ce2f46938ffce0d83105fa022658e6e9fab3306e2b20557ad800e"
+    },
+    "geometry_system_05_comparison": {
+      "path": "frame_geometry/system_05_comparison.png",
+      "sha256": "72af10e5b158c72e1433a1842de27232c54ebb8b411a590a3312cc37e13d7fd2"
+    },
+    "geometry_system_06_skeleton": {
+      "path": "frame_geometry/system_06_skeleton.png",
+      "sha256": "ef54ea6bd898f8371e8628f97cb242abb00e5c736dca911ad6a8a50b028033cf"
+    },
+    "geometry_system_06_geometry_evidence": {
+      "path": "frame_geometry/system_06_geometry.png",
+      "sha256": "79db1cba40ecb52b77c62476b31ba0cc0293cf4db0f0114196bb3a24dbbc65df"
+    },
+    "geometry_system_06_comparison": {
+      "path": "frame_geometry/system_06_comparison.png",
+      "sha256": "ac893b7398db5d5297096e0e94913178f6f64712df80da33bb1eb9c1a94fdd25"
+    },
+    "geometry_system_07_skeleton": {
+      "path": "frame_geometry/system_07_skeleton.png",
+      "sha256": "dfc74e418bd1132c895151ab89a31f6afd49a0b82207ec7c259b098581e6f518"
+    },
+    "geometry_system_07_geometry_evidence": {
+      "path": "frame_geometry/system_07_geometry.png",
+      "sha256": "efd12fa597397254be95408327fb734ebfa1022990b2c972370864bb842d85c7"
+    },
+    "geometry_system_07_comparison": {
+      "path": "frame_geometry/system_07_comparison.png",
+      "sha256": "d130e74a954e04a896c752270940b2cc406a5bdbd95a017916b7d718e000de86"
+    },
+    "geometry_system_08_skeleton": {
+      "path": "frame_geometry/system_08_skeleton.png",
+      "sha256": "9b0ed0105b5de1a7cde67cff4b78d1c27e60039e75030d926966ef11678d28c8"
+    },
+    "geometry_system_08_geometry_evidence": {
+      "path": "frame_geometry/system_08_geometry.png",
+      "sha256": "823ed0076288cb53151fbd64f839787abbf866e464181d6a2bf8c6fa138f86c2"
+    },
+    "geometry_system_08_comparison": {
+      "path": "frame_geometry/system_08_comparison.png",
+      "sha256": "059a6817a79567fd5cf16fd13f96f2eccf7deb86cc3a0f24ff5cc34584894710"
+    },
+    "geometry_system_09_skeleton": {
+      "path": "frame_geometry/system_09_skeleton.png",
+      "sha256": "fc265e0a78f4b4a6b60aa4e31d97f52c1fe2fdfde0c08d3478c8c807ba01a815"
+    },
+    "geometry_system_09_geometry_evidence": {
+      "path": "frame_geometry/system_09_geometry.png",
+      "sha256": "ce08e711dd8ee9ae422d386eb7843825ed7a70bf07292f10dbeacfdd28cbed73"
+    },
+    "geometry_system_09_comparison": {
+      "path": "frame_geometry/system_09_comparison.png",
+      "sha256": "c9331b8dfc46bac3e131f910eea210dd7748361daab948b4bd620dd6e97e2f9f"
+    },
+    "geometry_system_10_skeleton": {
+      "path": "frame_geometry/system_10_skeleton.png",
+      "sha256": "4c67d2c8ebf5debaacd7ff1b2fbf500d1666afba47d887b22e2aa1d3fbcac310"
+    },
+    "geometry_system_10_geometry_evidence": {
+      "path": "frame_geometry/system_10_geometry.png",
+      "sha256": "b247dbb526bdd3caf4521f6d95d6ac561f32dddc1a3f51a969216bdbe5218cfc"
+    },
+    "geometry_system_10_comparison": {
+      "path": "frame_geometry/system_10_comparison.png",
+      "sha256": "98594a72151742b124a238a3fc41071c3e9e0b0b184541dbe79ca31326342ffe"
+    },
+    "geometry_system_11_skeleton": {
+      "path": "frame_geometry/system_11_skeleton.png",
+      "sha256": "e428fde72ae63a2d811c16e942ecd01b8eac5ee645283f25b3d83295bdc1a485"
+    },
+    "geometry_system_11_geometry_evidence": {
+      "path": "frame_geometry/system_11_geometry.png",
+      "sha256": "6501f5665bc7e264bd61448d379ff45fd92a337942b2639cc9246caae89f8833"
+    },
+    "geometry_system_11_comparison": {
+      "path": "frame_geometry/system_11_comparison.png",
+      "sha256": "4b92e50b7dd6664828aea270233d153990d2bf70a27aa458325f46e0214463b3"
+    },
+    "geometry_system_12_skeleton": {
+      "path": "frame_geometry/system_12_skeleton.png",
+      "sha256": "2ef7d07c4b4a92d029a6d107d862bb2f1c0164ea06e0e8d928719a01a72f87d6"
+    },
+    "geometry_system_12_geometry_evidence": {
+      "path": "frame_geometry/system_12_geometry.png",
+      "sha256": "4ad45157e96c867ecc8a6db0ee40689a0edf1713380dde0cd339f0fe5c529a2e"
+    },
+    "geometry_system_12_comparison": {
+      "path": "frame_geometry/system_12_comparison.png",
+      "sha256": "9f6e618f5de7f770dc2f1c8776c6ab94d941299bf48fae06d76c952f2f1b8e0c"
+    },
+    "geometry_system_13_skeleton": {
+      "path": "frame_geometry/system_13_skeleton.png",
+      "sha256": "7d7a2f6abf89245977003a2cc6662d28b8b7d43f5b2d21e0112c3d75e34da735"
+    },
+    "geometry_system_13_geometry_evidence": {
+      "path": "frame_geometry/system_13_geometry.png",
+      "sha256": "e818e010a4fb9fa795bed3aee539d58f74b3d9e714877fd17a509281b1001bd8"
+    },
+    "geometry_system_13_comparison": {
+      "path": "frame_geometry/system_13_comparison.png",
+      "sha256": "5f5e69398890f69d052079375ccc1457ccd437cc3406decff1660bfb23475b63"
+    },
+    "geometry_system_14_skeleton": {
+      "path": "frame_geometry/system_14_skeleton.png",
+      "sha256": "f08153185d38e11ae73aa222707c6ee6768e8e34f7d0159a615fe2c7f010bfdb"
+    },
+    "geometry_system_14_geometry_evidence": {
+      "path": "frame_geometry/system_14_geometry.png",
+      "sha256": "656992772dcd0e8b79cbff21c008dab13eb0b6a79d5aee000088633b8983c7c5"
+    },
+    "geometry_system_14_comparison": {
+      "path": "frame_geometry/system_14_comparison.png",
+      "sha256": "f0ac68cfeca93cf9e4c32592077c9b1a3169300cbf4dbd2739e401df0336edb9"
+    },
+    "geometry_system_15_skeleton": {
+      "path": "frame_geometry/system_15_skeleton.png",
+      "sha256": "a86c523fcfc3d7355fdb4926f25dab21993d0eff9a868ea5911a310150e6cff1"
+    },
+    "geometry_system_15_geometry_evidence": {
+      "path": "frame_geometry/system_15_geometry.png",
+      "sha256": "bff8f9a34017d0ce3b87c96d05f106679d707ca57ff29d92842c8b1ca3523900"
+    },
+    "geometry_system_15_comparison": {
+      "path": "frame_geometry/system_15_comparison.png",
+      "sha256": "7e2e5a0a42fcfbb0aea6d889eeb57a3a1b145f7f53dadd32486d0e1c08a45aeb"
+    },
+    "geometry_system_16_skeleton": {
+      "path": "frame_geometry/system_16_skeleton.png",
+      "sha256": "283daa582e20e09bac0151dbeefe6d497272199887b987f5ce95b2efce32c96d"
+    },
+    "geometry_system_16_geometry_evidence": {
+      "path": "frame_geometry/system_16_geometry.png",
+      "sha256": "ca260209cae0ab58099e4c2725aafd431944f06f5bc7ba8a0ce9c794a6bd793e"
+    },
+    "geometry_system_16_comparison": {
+      "path": "frame_geometry/system_16_comparison.png",
+      "sha256": "b8907356a034a6026c1f463737b07aa40972c9be602e9707aa4bc8b81ca54797"
+    },
+    "geometry_system_17_skeleton": {
+      "path": "frame_geometry/system_17_skeleton.png",
+      "sha256": "d2b1e793e06ac5d6b737c04143f220215518bd216395657bc40ddf665c312b9a"
+    },
+    "geometry_system_17_geometry_evidence": {
+      "path": "frame_geometry/system_17_geometry.png",
+      "sha256": "a342e030fcde72e6c77001276fde7eceafdb21977fcc6bc34eb0397a28a33ffe"
+    },
+    "geometry_system_17_comparison": {
+      "path": "frame_geometry/system_17_comparison.png",
+      "sha256": "14b9a0578f1e989995193f3018a6810002e34a132299aae61f6572a79a27fba5"
+    },
+    "geometry_system_18_skeleton": {
+      "path": "frame_geometry/system_18_skeleton.png",
+      "sha256": "f3106c0ed21cd81bcc889d5ef28f2fcc34ad7a239d5e0de67a41650edb885bff"
+    },
+    "geometry_system_18_geometry_evidence": {
+      "path": "frame_geometry/system_18_geometry.png",
+      "sha256": "960cb54ec5275a4d0af0214c46d798f8d02f117af1adc241dd00661620c5d9a4"
+    },
+    "geometry_system_18_comparison": {
+      "path": "frame_geometry/system_18_comparison.png",
+      "sha256": "2295370d9ca5e26c4098a442759de0a31684ac2f514093617dd83ca15bd1c67c"
+    },
+    "geometry_system_19_skeleton": {
+      "path": "frame_geometry/system_19_skeleton.png",
+      "sha256": "08631cc4ba0a76042674f7bf731edffaf95ed1d545e447e7d3cbba7b93855a55"
+    },
+    "geometry_system_19_geometry_evidence": {
+      "path": "frame_geometry/system_19_geometry.png",
+      "sha256": "e989e52f2c9a3359eac501c699278efe4fb3cb5564d0f7cfa1c9c68f354c8372"
+    },
+    "geometry_system_19_comparison": {
+      "path": "frame_geometry/system_19_comparison.png",
+      "sha256": "a61ce963ab01880d5b4d4fa33cb82b70bf2d6c8a4adebd38ea15a56b7fe8e393"
+    },
+    "geometry_system_20_skeleton": {
+      "path": "frame_geometry/system_20_skeleton.png",
+      "sha256": "85112a6ad8877c31bd6628d1e5b14d2991a62264726e92f6aee321361a9a1527"
+    },
+    "geometry_system_20_geometry_evidence": {
+      "path": "frame_geometry/system_20_geometry.png",
+      "sha256": "2846fd4b824b15eaa3a6230ecec50f17cfccfba8e7d3a83f45d3cb4867a8f558"
+    },
+    "geometry_system_20_comparison": {
+      "path": "frame_geometry/system_20_comparison.png",
+      "sha256": "75de779f6a2dd2b9dc848d34f90ee6cedfe5bbe1dcd0ee6b4b21c6a290fff9c0"
+    },
+    "crop_boundary_system_01": {
+      "path": "frame_verification/system_01_crop_boundary.png",
+      "sha256": "083007fa91e262acc86c8ed2773918af43bd12bcf6b16ca8df1ee0bd0fb3bdb3"
+    },
+    "crop_boundary_system_02": {
+      "path": "frame_verification/system_02_crop_boundary.png",
+      "sha256": "34c523ce3d4c20607f1963f1e013c637f72e87c56a64aa4ba1305a6241601dcc"
+    },
+    "crop_boundary_system_03": {
+      "path": "frame_verification/system_03_crop_boundary.png",
+      "sha256": "60e4e890a30d079bb705cc6c7823f9847719a19c61768ddf1b8453766c4facd3"
+    },
+    "crop_boundary_system_04": {
+      "path": "frame_verification/system_04_crop_boundary.png",
+      "sha256": "bdeac5211e1676e4bc7d438d243db9012d40200e5fd8aff45b84a2825651b92a"
+    },
+    "crop_boundary_system_05": {
+      "path": "frame_verification/system_05_crop_boundary.png",
+      "sha256": "c30a83aeecf018a05d331f33ff557d33541bc5aa76d9a2b4649137e1472caa4a"
+    },
+    "crop_boundary_system_06": {
+      "path": "frame_verification/system_06_crop_boundary.png",
+      "sha256": "52d100c359727bdf706a2102be9cc4ea6d89fa511a5107d62bd544f511497628"
+    },
+    "crop_boundary_system_07": {
+      "path": "frame_verification/system_07_crop_boundary.png",
+      "sha256": "0942e993e5f280b5fd1b2023e43a630f62f7e9fcf3b07a5f733458ff4767faf4"
+    },
+    "crop_boundary_system_08": {
+      "path": "frame_verification/system_08_crop_boundary.png",
+      "sha256": "8659da4980e3061cd19f7417376c163f32303f10b5d9829ef150830ef66b3888"
+    },
+    "crop_boundary_system_09": {
+      "path": "frame_verification/system_09_crop_boundary.png",
+      "sha256": "ca95ff7374f7cef0d0e6c5fa8976e0af80c517829e29ffb0ed72da883449cdbc"
+    },
+    "crop_boundary_system_10": {
+      "path": "frame_verification/system_10_crop_boundary.png",
+      "sha256": "3bbadf849bb7ce00dbc7b52f0f6ce0db403cd8db56674a8a14ced90758f5282a"
+    },
+    "crop_boundary_system_11": {
+      "path": "frame_verification/system_11_crop_boundary.png",
+      "sha256": "4ed20f71233481330beac632938196ab6b524a13bd57637adda15612c30e853f"
+    },
+    "crop_boundary_system_12": {
+      "path": "frame_verification/system_12_crop_boundary.png",
+      "sha256": "e8d0c10e4efaae99811c20b6f2d15f353787e998d5614beae2d7726eb7e8d308"
+    },
+    "crop_boundary_system_13": {
+      "path": "frame_verification/system_13_crop_boundary.png",
+      "sha256": "879d47a9b003b220cbaf17986e78e1cb8f0c8339350249f2425a4ab8b3f6c72a"
+    },
+    "crop_boundary_system_14": {
+      "path": "frame_verification/system_14_crop_boundary.png",
+      "sha256": "5f477d55182f0061cb2d7d183d9138abee49a6ec8a1a4ead3f4389fcc2a33d0c"
+    },
+    "crop_boundary_system_15": {
+      "path": "frame_verification/system_15_crop_boundary.png",
+      "sha256": "f6fa0844d16cfc27a43601c22178c59f70da854a5dc3c08d4380aaa2be1369f8"
+    },
+    "crop_boundary_system_16": {
+      "path": "frame_verification/system_16_crop_boundary.png",
+      "sha256": "0d94fe748e3cfd0ee9da985d1455fe75cfb1851c49c02839f182ef653d074d4e"
+    },
+    "crop_boundary_system_17": {
+      "path": "frame_verification/system_17_crop_boundary.png",
+      "sha256": "b2962eed6e4477efee7a41ca9a765d0e366bcf294ff5818489e7e08fe1d2f663"
+    },
+    "crop_boundary_system_18": {
+      "path": "frame_verification/system_18_crop_boundary.png",
+      "sha256": "46e899844ad2e3224136eaf899b876eedc3f7f67a75886b7ca327e18cc200788"
+    },
+    "crop_boundary_system_19": {
+      "path": "frame_verification/system_19_crop_boundary.png",
+      "sha256": "6be8a95aa0ebe73ee6c2438d9877903be771b51d9e2da1bc7e58f8b326f6de2b"
+    },
+    "crop_boundary_system_20": {
+      "path": "frame_verification/system_20_crop_boundary.png",
+      "sha256": "0fe604d46cd1b6553511c8b94e2507fdf2b78fa9a8d2cb51ddb84fe9290d30b4"
+    }
+  },
+  "page_images": [
+    {
+      "page": 1,
+      "path": "source_crops/page-1.png",
+      "sha256": "a932aa23ea752afe0cbdea867c0e37b5e6e2419efa380efa04ef40c085253079",
+      "width": 1663,
+      "height": 2180,
+      "edge_ink": {
+        "top": 1527,
+        "bottom": 1662,
+        "left": 2126,
+        "right": 43
+      },
+      "long_horizontal_ink_groups": [
+        [
+          0,
+          9
+        ],
+        [
+          2147,
+          2179
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "path": "source_crops/page-2.png",
+      "sha256": "81b40017460f0500a6fbc278002eab681d6e90648a97511b05c1ae4994d5e2b8",
+      "width": 1655,
+      "height": 2154,
+      "edge_ink": {
+        "top": 1655,
+        "bottom": 1544,
+        "left": 83,
+        "right": 2113
+      },
+      "long_horizontal_ink_groups": [
+        [
+          0,
+          16
+        ],
+        [
+          256,
+          258
+        ],
+        [
+          268,
+          270
+        ],
+        [
+          280,
+          282
+        ],
+        [
+          292,
+          295
+        ],
+        [
+          303,
+          307
+        ],
+        [
+          415,
+          417
+        ],
+        [
+          427,
+          430
+        ],
+        [
+          439,
+          442
+        ],
+        [
+          452,
+          454
+        ],
+        [
+          464,
+          466
+        ],
+        [
+          626,
+          628
+        ],
+        [
+          639,
+          640
+        ],
+        [
+          650,
+          653
+        ],
+        [
+          663,
+          665
+        ],
+        [
+          674,
+          677
+        ],
+        [
+          785,
+          787
+        ],
+        [
+          798,
+          799
+        ],
+        [
+          810,
+          812
+        ],
+        [
+          821,
+          824
+        ],
+        [
+          834,
+          835
+        ],
+        [
+          997,
+          999
+        ],
+        [
+          1010,
+          1011
+        ],
+        [
+          1022,
+          1023
+        ],
+        [
+          1034,
+          1036
+        ],
+        [
+          1046,
+          1047
+        ],
+        [
+          1156,
+          1158
+        ],
+        [
+          1169,
+          1171
+        ],
+        [
+          1181,
+          1183
+        ],
+        [
+          1193,
+          1195
+        ],
+        [
+          1205,
+          1207
+        ],
+        [
+          1369,
+          1371
+        ],
+        [
+          1381,
+          1383
+        ],
+        [
+          1394,
+          1395
+        ],
+        [
+          1405,
+          1408
+        ],
+        [
+          1417,
+          1420
+        ],
+        [
+          1528,
+          1530
+        ],
+        [
+          1541,
+          1542
+        ],
+        [
+          1553,
+          1554
+        ],
+        [
+          1565,
+          1567
+        ],
+        [
+          1577,
+          1579
+        ],
+        [
+          1740,
+          1742
+        ],
+        [
+          1752,
+          1754
+        ],
+        [
+          1764,
+          1766
+        ],
+        [
+          1776,
+          1778
+        ],
+        [
+          1788,
+          1790
+        ],
+        [
+          1899,
+          1901
+        ],
+        [
+          1912,
+          1913
+        ],
+        [
+          1924,
+          1926
+        ],
+        [
+          1936,
+          1938
+        ],
+        [
+          1948,
+          1950
+        ],
+        [
+          2153,
+          2153
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "path": "source_crops/page-3.png",
+      "sha256": "25e6173f0709042c03e5ff5eda897ce349e54d813e3bca87c9346a45a7636505",
+      "width": 1688,
+      "height": 2179,
+      "edge_ink": {
+        "top": 1551,
+        "bottom": 1687,
+        "left": 2066,
+        "right": 42
+      },
+      "long_horizontal_ink_groups": [
+        [
+          0,
+          6
+        ],
+        [
+          2149,
+          2178
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "path": "source_crops/page-4.png",
+      "sha256": "707a9f31a7760971d0ebdf41b6f874d8644fe6f57e0722ca7af5f12540ecd588",
+      "width": 1646,
+      "height": 2153,
+      "edge_ink": {
+        "top": 1646,
+        "bottom": 1084,
+        "left": 91,
+        "right": 2153
+      },
+      "long_horizontal_ink_groups": [
+        [
+          0,
+          15
+        ],
+        [
+          250,
+          252
+        ],
+        [
+          263,
+          265
+        ],
+        [
+          275,
+          277
+        ],
+        [
+          287,
+          289
+        ],
+        [
+          299,
+          301
+        ],
+        [
+          410,
+          412
+        ],
+        [
+          423,
+          424
+        ],
+        [
+          435,
+          437
+        ],
+        [
+          447,
+          449
+        ],
+        [
+          460,
+          461
+        ],
+        [
+          623,
+          625
+        ],
+        [
+          635,
+          637
+        ],
+        [
+          648,
+          649
+        ],
+        [
+          660,
+          662
+        ],
+        [
+          672,
+          674
+        ],
+        [
+          780,
+          781
+        ],
+        [
+          792,
+          794
+        ],
+        [
+          805,
+          807
+        ],
+        [
+          817,
+          818
+        ],
+        [
+          829,
+          831
+        ],
+        [
+          995,
+          997
+        ],
+        [
+          1007,
+          1009
+        ],
+        [
+          1020,
+          1022
+        ],
+        [
+          1032,
+          1034
+        ],
+        [
+          1045,
+          1046
+        ],
+        [
+          1154,
+          1155
+        ],
+        [
+          1165,
+          1168
+        ],
+        [
+          1178,
+          1180
+        ],
+        [
+          1190,
+          1192
+        ],
+        [
+          1202,
+          1204
+        ],
+        [
+          1366,
+          1368
+        ],
+        [
+          1379,
+          1380
+        ],
+        [
+          1391,
+          1393
+        ],
+        [
+          1403,
+          1405
+        ],
+        [
+          1416,
+          1418
+        ],
+        [
+          1523,
+          1525
+        ],
+        [
+          1535,
+          1537
+        ],
+        [
+          1548,
+          1550
+        ],
+        [
+          1560,
+          1562
+        ],
+        [
+          1572,
+          1574
+        ],
+        [
+          1739,
+          1741
+        ],
+        [
+          1751,
+          1753
+        ],
+        [
+          1764,
+          1765
+        ],
+        [
+          1776,
+          1778
+        ],
+        [
+          1788,
+          1790
+        ],
+        [
+          1896,
+          1898
+        ],
+        [
+          1909,
+          1910
+        ],
+        [
+          1921,
+          1922
+        ],
+        [
+          1933,
+          1935
+        ],
+        [
+          1946,
+          1947
+        ],
+        [
+          2152,
+          2152
+        ]
+      ]
+    }
+  ],
+  "proposed_frame": {
+    "physical_bar_count": 63,
+    "printed_meter": {
+      "beats": 12,
+      "beat_type": 8
+    },
+    "key": {
+      "fifths": -3,
+      "label": "Three flats; E-flat major"
+    },
+    "printed_key_changes": [],
+    "pickup_or_partial_bars": [],
+    "repeat_boundaries": [],
+    "score_layout": {
+      "schema": "score-layout.v1",
+      "players": [
+        {
+          "id": "piano",
+          "label": "Piano",
+          "part_id": "P1",
+          "staff_ids": [
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "P1",
+          "name": "Piano",
+          "player_id": "piano"
+        }
+      ],
+      "staves": [
+        {
+          "id": "1",
+          "part_id": "P1",
+          "staff_in_part": "1",
+          "player_id": "piano",
+          "label": "Piano upper"
+        },
+        {
+          "id": "2",
+          "part_id": "P1",
+          "staff_in_part": "2",
+          "player_id": "piano",
+          "label": "Piano lower"
+        }
+      ]
+    },
+    "clefs": {
+      "open": {
+        "staff1": {
+          "sign": "G",
+          "line": 2
+        },
+        "staff2": {
+          "sign": "F",
+          "line": 4
+        }
+      },
+      "changes": []
+    },
+    "systems": [
+      {
+        "system": 1,
+        "page": 1,
+        "physical_range": [
+          1,
+          3
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_01.png",
+        "crop_sha256": "772860957cd5b766ef4365e3ec2292ba29fd50a7ba20a8553adefa5305cee3d5",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_01_crop_boundary.png",
+          "sha256": "083007fa91e262acc86c8ed2773918af43bd12bcf6b16ca8df1ee0bd0fb3bdb3",
+          "page": 1,
+          "crop_bbox_page_px": [
+            120,
+            345,
+            1570,
+            705
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P001",
+            "index": 1,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P002",
+            "index": 2,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P003",
+            "index": 3,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 2,
+        "page": 1,
+        "physical_range": [
+          4,
+          6
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_02.png",
+        "crop_sha256": "a2e69e198c404ac4050025f03c45dd26356c9c953dd87dd85611ce885c0df1a6",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_02_crop_boundary.png",
+          "sha256": "34c523ce3d4c20607f1963f1e013c637f72e87c56a64aa4ba1305a6241601dcc",
+          "page": 1,
+          "crop_bbox_page_px": [
+            120,
+            690,
+            1570,
+            1040
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P004",
+            "index": 4,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P005",
+            "index": 5,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P006",
+            "index": 6,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 3,
+        "page": 1,
+        "physical_range": [
+          7,
+          9
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_03.png",
+        "crop_sha256": "d7c335960ca6c1190974abc28ade05fea234f96e2452fa3ac0c8510c94ff4764",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_03_crop_boundary.png",
+          "sha256": "60e4e890a30d079bb705cc6c7823f9847719a19c61768ddf1b8453766c4facd3",
+          "page": 1,
+          "crop_bbox_page_px": [
+            120,
+            1020,
+            1570,
+            1350
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P007",
+            "index": 7,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P008",
+            "index": 8,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P009",
+            "index": 9,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 4,
+        "page": 1,
+        "physical_range": [
+          10,
+          12
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_04.png",
+        "crop_sha256": "559c277882b923d083f6c6ceff8862ed54755bd96c7e2bf652a7e635c5c586c2",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_04_crop_boundary.png",
+          "sha256": "bdeac5211e1676e4bc7d438d243db9012d40200e5fd8aff45b84a2825651b92a",
+          "page": 1,
+          "crop_bbox_page_px": [
+            120,
+            1350,
+            1570,
+            1690
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P010",
+            "index": 10,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P011",
+            "index": 11,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P012",
+            "index": 12,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 5,
+        "page": 1,
+        "physical_range": [
+          13,
+          15
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_05.png",
+        "crop_sha256": "2b189f765194684ab490db6781d6a1877ab58f01e1a1d23aaa3f2c8568936066",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_05_crop_boundary.png",
+          "sha256": "c30a83aeecf018a05d331f33ff557d33541bc5aa76d9a2b4649137e1472caa4a",
+          "page": 1,
+          "crop_bbox_page_px": [
+            120,
+            1675,
+            1570,
+            2010
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P013",
+            "index": 13,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P014",
+            "index": 14,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P015",
+            "index": 15,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 6,
+        "page": 2,
+        "physical_range": [
+          16,
+          18
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_06.png",
+        "crop_sha256": "a3c46bc0577ec878a11441ce153930f2c5eacfd781f4c95c2b53aa9d43de1f6f",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_06_crop_boundary.png",
+          "sha256": "52d100c359727bdf706a2102be9cc4ea6d89fa511a5107d62bd544f511497628",
+          "page": 2,
+          "crop_bbox_page_px": [
+            145,
+            170,
+            1570,
+            520
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P016",
+            "index": 16,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P017",
+            "index": 17,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P018",
+            "index": 18,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 7,
+        "page": 2,
+        "physical_range": [
+          19,
+          21
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_07.png",
+        "crop_sha256": "73a120c5a277927b29775eb30803d40a11f3744915928eb2ab41f4f773a86225",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_07_crop_boundary.png",
+          "sha256": "0942e993e5f280b5fd1b2023e43a630f62f7e9fcf3b07a5f733458ff4767faf4",
+          "page": 2,
+          "crop_bbox_page_px": [
+            145,
+            540,
+            1570,
+            885
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P019",
+            "index": 19,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P020",
+            "index": 20,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P021",
+            "index": 21,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 8,
+        "page": 2,
+        "physical_range": [
+          22,
+          24
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_08.png",
+        "crop_sha256": "d84e3a4449bab894d3205b2eafe6450313feea1b1ff68922e25d1a1b1ea35d0e",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_08_crop_boundary.png",
+          "sha256": "8659da4980e3061cd19f7417376c163f32303f10b5d9829ef150830ef66b3888",
+          "page": 2,
+          "crop_bbox_page_px": [
+            145,
+            920,
+            1570,
+            1265
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P022",
+            "index": 22,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P023",
+            "index": 23,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P024",
+            "index": 24,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 9,
+        "page": 2,
+        "physical_range": [
+          25,
+          27
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_09.png",
+        "crop_sha256": "83a6b2aeacb4c6761b1edc89cc898b0dd82909ba9c416a302079137cee43c8e2",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_09_crop_boundary.png",
+          "sha256": "ca95ff7374f7cef0d0e6c5fa8976e0af80c517829e29ffb0ed72da883449cdbc",
+          "page": 2,
+          "crop_bbox_page_px": [
+            145,
+            1305,
+            1570,
+            1635
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P025",
+            "index": 25,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P026",
+            "index": 26,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P027",
+            "index": 27,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 10,
+        "page": 2,
+        "physical_range": [
+          28,
+          30
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_10.png",
+        "crop_sha256": "faae84a8aeb66e52dc9adac7f2487d3b1d877e5923967473af1c0f47ff513d0a",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_10_crop_boundary.png",
+          "sha256": "3bbadf849bb7ce00dbc7b52f0f6ce0db403cd8db56674a8a14ced90758f5282a",
+          "page": 2,
+          "crop_bbox_page_px": [
+            145,
+            1670,
+            1570,
+            2045
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P028",
+            "index": 28,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P029",
+            "index": 29,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P030",
+            "index": 30,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 11,
+        "page": 3,
+        "physical_range": [
+          31,
+          33
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_11.png",
+        "crop_sha256": "c442a954e9b7088d016b9cebad2e68a59c35a42263dd5868ea27a7a667d71444",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_11_crop_boundary.png",
+          "sha256": "4ed20f71233481330beac632938196ab6b524a13bd57637adda15612c30e853f",
+          "page": 3,
+          "crop_bbox_page_px": [
+            145,
+            170,
+            1595,
+            500
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P031",
+            "index": 31,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P032",
+            "index": 32,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P033",
+            "index": 33,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 12,
+        "page": 3,
+        "physical_range": [
+          34,
+          36
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_12.png",
+        "crop_sha256": "24a4fd8a3bcce8a3b5dd80bef0bf9da53b4222d21a6b3397bd1df773c6226a34",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_12_crop_boundary.png",
+          "sha256": "e8d0c10e4efaae99811c20b6f2d15f353787e998d5614beae2d7726eb7e8d308",
+          "page": 3,
+          "crop_bbox_page_px": [
+            145,
+            530,
+            1595,
+            890
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P034",
+            "index": 34,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P035",
+            "index": 35,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P036",
+            "index": 36,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 13,
+        "page": 3,
+        "physical_range": [
+          37,
+          39
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_13.png",
+        "crop_sha256": "773e6e458669d5640d5b9dabea955038aebc928c96a967c1d7175a7995b0cdd3",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_13_crop_boundary.png",
+          "sha256": "879d47a9b003b220cbaf17986e78e1cb8f0c8339350249f2425a4ab8b3f6c72a",
+          "page": 3,
+          "crop_bbox_page_px": [
+            145,
+            880,
+            1595,
+            1250
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P037",
+            "index": 37,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P038",
+            "index": 38,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P039",
+            "index": 39,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 14,
+        "page": 3,
+        "physical_range": [
+          40,
+          42
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_14.png",
+        "crop_sha256": "c8e829fdffa55517d48df28d3f3e8e73a96884335a45f933f5df6c0dfcb1ddb0",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_14_crop_boundary.png",
+          "sha256": "5f477d55182f0061cb2d7d183d9138abee49a6ec8a1a4ead3f4389fcc2a33d0c",
+          "page": 3,
+          "crop_bbox_page_px": [
+            145,
+            1255,
+            1595,
+            1640
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P040",
+            "index": 40,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P041",
+            "index": 41,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P042",
+            "index": 42,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 15,
+        "page": 3,
+        "physical_range": [
+          43,
+          45
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_15.png",
+        "crop_sha256": "89f06a1569691d605ffa0ed66c2ec9b24fcb8e87e95e0c426ce6e246a2787fab",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_15_crop_boundary.png",
+          "sha256": "f6fa0844d16cfc27a43601c22178c59f70da854a5dc3c08d4380aaa2be1369f8",
+          "page": 3,
+          "crop_bbox_page_px": [
+            145,
+            1615,
+            1595,
+            2015
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P043",
+            "index": 43,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P044",
+            "index": 44,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P045",
+            "index": 45,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 16,
+        "page": 4,
+        "physical_range": [
+          46,
+          48
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_16.png",
+        "crop_sha256": "2a31ec8d49b8e86ddf9698b6e769c8b320025f0a1d21caaafafcdbef6e98964d",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_16_crop_boundary.png",
+          "sha256": "0d94fe748e3cfd0ee9da985d1455fe75cfb1851c49c02839f182ef653d074d4e",
+          "page": 4,
+          "crop_bbox_page_px": [
+            145,
+            170,
+            1570,
+            520
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P046",
+            "index": 46,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P047",
+            "index": 47,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P048",
+            "index": 48,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 17,
+        "page": 4,
+        "physical_range": [
+          49,
+          51
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_17.png",
+        "crop_sha256": "846656597a9aa34035f74c0e6b79f30b4b86d787d314eb2ce54684613b6831c4",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_17_crop_boundary.png",
+          "sha256": "b2962eed6e4477efee7a41ca9a765d0e366bcf294ff5818489e7e08fe1d2f663",
+          "page": 4,
+          "crop_bbox_page_px": [
+            145,
+            550,
+            1570,
+            885
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P049",
+            "index": 49,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P050",
+            "index": 50,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P051",
+            "index": 51,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 18,
+        "page": 4,
+        "physical_range": [
+          52,
+          54
+        ],
+        "expected_region_count": 3,
+        "crop_path": "source_crops/system_18.png",
+        "crop_sha256": "ed1b1036be13984c0dc877e0ce35a20d0bc81615dc1d950c616ac20f5958275e",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_18_crop_boundary.png",
+          "sha256": "46e899844ad2e3224136eaf899b876eedc3f7f67a75886b7ca327e18cc200788",
+          "page": 4,
+          "crop_bbox_page_px": [
+            145,
+            910,
+            1570,
+            1265
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P052",
+            "index": 52,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P053",
+            "index": 53,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P054",
+            "index": 54,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 19,
+        "page": 4,
+        "physical_range": [
+          55,
+          58
+        ],
+        "expected_region_count": 4,
+        "crop_path": "source_crops/system_19.png",
+        "crop_sha256": "30f0f41572a6d7307fe7b693fdb193a541b33284fad37c781e6fa46b250ac1c3",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_19_crop_boundary.png",
+          "sha256": "6be8a95aa0ebe73ee6c2438d9877903be771b51d9e2da1bc7e58f8b326f6de2b",
+          "page": 4,
+          "crop_bbox_page_px": [
+            145,
+            1300,
+            1570,
+            1640
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P055",
+            "index": 55,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P056",
+            "index": 56,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P057",
+            "index": 57,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P058",
+            "index": 58,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      },
+      {
+        "system": 20,
+        "page": 4,
+        "physical_range": [
+          59,
+          63
+        ],
+        "expected_region_count": 5,
+        "crop_path": "source_crops/system_20.png",
+        "crop_sha256": "040307678691a05907968f614090923de21ff00b5354ba5749b045a381b328e9",
+        "crop_boundary_overlay": {
+          "path": "frame_verification/system_20_crop_boundary.png",
+          "sha256": "0fe604d46cd1b6553511c8b94e2507fdf2b78fa9a8d2cb51ddb84fe9290d30b4",
+          "page": 4,
+          "crop_bbox_page_px": [
+            145,
+            1670,
+            1570,
+            2020
+          ],
+          "instruction": "The red rectangle is the proposed system crop. Confirm from the full page that no tempo, dynamic, hairpin, slur, stem, flag, pedal, octave line, or other musical ink lies outside it."
+        },
+        "proposed_regions": [
+          {
+            "id": "P059",
+            "index": 59,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P060",
+            "index": 60,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P061",
+            "index": 61,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P062",
+            "index": 62,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          },
+          {
+            "id": "P063",
+            "index": 63,
+            "flags": [],
+            "capacity_q": "6",
+            "capacity_plain": "12 eighth-note units"
+          }
+        ]
+      }
+    ]
+  },
+  "required_response_schema": "frame_verifier_response.v1",
+  "required_verifier": {
+    "provider": "CODEX",
+    "edition_scope": "schirmer-1915-plate25496-op38no1-dbed171b510c",
+    "execution_mode": "codex_cli_isolated_sessions",
+    "persistent_session_required": false
+  },
+  "operator_language": "Use plain notation names. Never expose quarter-unit abbreviations such as q in human_summary or questions. Red means a region has one or more named frame landmarks to verify; blue means it was directly checked and is a normal bar with none.",
+  "geometry_assist": {
+    "schema": "frame-geometry-assist.v1",
+    "manifest_path": "frame_geometry/manifest.json",
+    "manifest_sha256": "0c708c330aefc7eec4c3e6cd2eb529e14e43c0b0ff301232385a8194e29af4be",
+    "authority": "non_authoritative_geometry_assist",
+    "print_remains_authority": true,
+    "semantic_omr_content_exposed": false,
+    "instructions": "Use the skeleton and barline evidence to prioritize inspection. Confirm every final boundary against the printed crop. Candidate geometry may be accepted, adjusted, or rejected; never pass from model confidence or agreement alone.",
+    "systems": [
+      {
+        "system": 1,
+        "page": 1,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          172,
+          667,
+          670,
+          1031,
+          1033,
+          1385
+        ],
+        "proposed_boundaries_crop_px": [
+          173,
+          668,
+          1032,
+          1383
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_01_skeleton.png",
+            "sha256": "10f481d207cf496b4a0c2eaaf5238e0d8e6746ac4d9e6aae6b8a4b461033f85f"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_01_geometry.png",
+            "sha256": "0c7d8127c366866459e1cf4caea44a44018f15db42e83dd3bc1e50476463f25f"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_01_comparison.png",
+            "sha256": "afbcd79ea497a0646e0a089de1e163df7ee78eb53529e83b284df4b4966674a6"
+          }
+        }
+      },
+      {
+        "system": 2,
+        "page": 1,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          49,
+          566,
+          567,
+          963,
+          965,
+          1390
+        ],
+        "proposed_boundaries_crop_px": [
+          50,
+          567,
+          963,
+          1388
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          0,
+          0,
+          2,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_02_skeleton.png",
+            "sha256": "7e639d16ed6909f3ca1c1e5f9f3305a70b4109c6b35c7a34d3caae7f22b06c17"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_02_geometry.png",
+            "sha256": "2e9b4a966bd11d9d31bb13400a4873a8eaf0de216fd1b0d9487c30c74a72c88d"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_02_comparison.png",
+            "sha256": "893e57077dd54f87b1b596226cdb248dc85a0930f2c2538c7e5601dd356271de"
+          }
+        }
+      },
+      {
+        "system": 3,
+        "page": 1,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          55,
+          566,
+          569,
+          995,
+          997,
+          1396
+        ],
+        "proposed_boundaries_crop_px": [
+          56,
+          567,
+          995,
+          1394
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          2,
+          0,
+          2,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_03_skeleton.png",
+            "sha256": "04fc261dcb8d3f6218b9b5ddaab7e600245ecef85ffc3b9dd235bd606d28d8d9"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_03_geometry.png",
+            "sha256": "79b99b1faf880f0b350e249cfec63247f00ba31116a7a8c7994d0a626de9c900"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_03_comparison.png",
+            "sha256": "14eba085ec2b916c71adc55488c49725898dd88841a21c4cf676e215aa8f3147"
+          }
+        }
+      },
+      {
+        "system": 4,
+        "page": 1,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          61,
+          595,
+          597,
+          983,
+          986,
+          1403
+        ],
+        "proposed_boundaries_crop_px": [
+          61,
+          596,
+          984,
+          1400
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_04_skeleton.png",
+            "sha256": "1a64878a7c9446efe419fe99d5eadcabe10c18d253ef72548b7c4feb1251f653"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_04_geometry.png",
+            "sha256": "aaaff53db87eb78b0562c615340fc1a2f0be9f1fbfefe2b2d93b3b3871725142"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_04_comparison.png",
+            "sha256": "eda30439dc82603dde8b1283f213fe3955dc49a6840c33a5b27b4b7ba61411b9"
+          }
+        }
+      },
+      {
+        "system": 5,
+        "page": 1,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          66,
+          573,
+          576,
+          978,
+          980,
+          1409
+        ],
+        "proposed_boundaries_crop_px": [
+          67,
+          575,
+          979,
+          1407
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_05_skeleton.png",
+            "sha256": "8997bf10c897ae7e35aea8fd3499f88b339f3a524c011708bdc110d6dc39de74"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_05_geometry.png",
+            "sha256": "8e2dddcea02ce2f46938ffce0d83105fa022658e6e9fab3306e2b20557ad800e"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_05_comparison.png",
+            "sha256": "72af10e5b158c72e1433a1842de27232c54ebb8b411a590a3312cc37e13d7fd2"
+          }
+        }
+      },
+      {
+        "system": 6,
+        "page": 2,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          49,
+          575,
+          576,
+          991,
+          992,
+          1382
+        ],
+        "proposed_boundaries_crop_px": [
+          50,
+          576,
+          991,
+          1381
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_06_skeleton.png",
+            "sha256": "ef54ea6bd898f8371e8628f97cb242abb00e5c736dca911ad6a8a50b028033cf"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_06_geometry.png",
+            "sha256": "79db1cba40ecb52b77c62476b31ba0cc0293cf4db0f0114196bb3a24dbbc65df"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_06_comparison.png",
+            "sha256": "ac893b7398db5d5297096e0e94913178f6f64712df80da33bb1eb9c1a94fdd25"
+          }
+        }
+      },
+      {
+        "system": 7,
+        "page": 2,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          47,
+          592,
+          593,
+          984,
+          985,
+          1380
+        ],
+        "proposed_boundaries_crop_px": [
+          47,
+          592,
+          984,
+          1379
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_07_skeleton.png",
+            "sha256": "dfc74e418bd1132c895151ab89a31f6afd49a0b82207ec7c259b098581e6f518"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_07_geometry.png",
+            "sha256": "efd12fa597397254be95408327fb734ebfa1022990b2c972370864bb842d85c7"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_07_comparison.png",
+            "sha256": "d130e74a954e04a896c752270940b2cc406a5bdbd95a017916b7d718e000de86"
+          }
+        }
+      },
+      {
+        "system": 8,
+        "page": 2,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          45,
+          580,
+          582,
+          993,
+          995,
+          1379
+        ],
+        "proposed_boundaries_crop_px": [
+          45,
+          581,
+          994,
+          1378
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_08_skeleton.png",
+            "sha256": "9b0ed0105b5de1a7cde67cff4b78d1c27e60039e75030d926966ef11678d28c8"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_08_geometry.png",
+            "sha256": "823ed0076288cb53151fbd64f839787abbf866e464181d6a2bf8c6fa138f86c2"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_08_comparison.png",
+            "sha256": "059a6817a79567fd5cf16fd13f96f2eccf7deb86cc3a0f24ff5cc34584894710"
+          }
+        }
+      },
+      {
+        "system": 9,
+        "page": 2,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          43,
+          586,
+          587,
+          982,
+          1376
+        ],
+        "proposed_boundaries_crop_px": [
+          43,
+          586,
+          982,
+          1375
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "confidence_counts": {
+          "high": 5,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_09_skeleton.png",
+            "sha256": "fc265e0a78f4b4a6b60aa4e31d97f52c1fe2fdfde0c08d3478c8c807ba01a815"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_09_geometry.png",
+            "sha256": "ce08e711dd8ee9ae422d386eb7843825ed7a70bf07292f10dbeacfdd28cbed73"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_09_comparison.png",
+            "sha256": "c9331b8dfc46bac3e131f910eea210dd7748361daab948b4bd620dd6e97e2f9f"
+          }
+        }
+      },
+      {
+        "system": 10,
+        "page": 2,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          42,
+          611,
+          612,
+          1032,
+          1033,
+          1374
+        ],
+        "proposed_boundaries_crop_px": [
+          42,
+          611,
+          1033,
+          1373
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_10_skeleton.png",
+            "sha256": "4c67d2c8ebf5debaacd7ff1b2fbf500d1666afba47d887b22e2aa1d3fbcac310"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_10_geometry.png",
+            "sha256": "b247dbb526bdd3caf4521f6d95d6ac561f32dddc1a3f51a969216bdbe5218cfc"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_10_comparison.png",
+            "sha256": "98594a72151742b124a238a3fc41071c3e9e0b0b184541dbe79ca31326342ffe"
+          }
+        }
+      },
+      {
+        "system": 11,
+        "page": 3,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          45,
+          604,
+          607,
+          990,
+          993,
+          1391
+        ],
+        "proposed_boundaries_crop_px": [
+          46,
+          605,
+          992,
+          1389
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_11_skeleton.png",
+            "sha256": "e428fde72ae63a2d811c16e942ecd01b8eac5ee645283f25b3d83295bdc1a485"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_11_geometry.png",
+            "sha256": "6501f5665bc7e264bd61448d379ff45fd92a337942b2639cc9246caae89f8833"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_11_comparison.png",
+            "sha256": "4b92e50b7dd6664828aea270233d153990d2bf70a27aa458325f46e0214463b3"
+          }
+        }
+      },
+      {
+        "system": 12,
+        "page": 3,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          53,
+          564,
+          567,
+          978,
+          981,
+          1399
+        ],
+        "proposed_boundaries_crop_px": [
+          54,
+          566,
+          980,
+          1398
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_12_skeleton.png",
+            "sha256": "2ef7d07c4b4a92d029a6d107d862bb2f1c0164ea06e0e8d928719a01a72f87d6"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_12_geometry.png",
+            "sha256": "4ad45157e96c867ecc8a6db0ee40689a0edf1713380dde0cd339f0fe5c529a2e"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_12_comparison.png",
+            "sha256": "9f6e618f5de7f770dc2f1c8776c6ab94d941299bf48fae06d76c952f2f1b8e0c"
+          }
+        }
+      },
+      {
+        "system": 13,
+        "page": 3,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          61,
+          617,
+          621,
+          1025,
+          1028,
+          1407
+        ],
+        "proposed_boundaries_crop_px": [
+          62,
+          619,
+          1026,
+          1406
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_13_skeleton.png",
+            "sha256": "7d7a2f6abf89245977003a2cc6662d28b8b7d43f5b2d21e0112c3d75e34da735"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_13_geometry.png",
+            "sha256": "e818e010a4fb9fa795bed3aee539d58f74b3d9e714877fd17a509281b1001bd8"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_13_comparison.png",
+            "sha256": "5f5e69398890f69d052079375ccc1457ccd437cc3406decff1660bfb23475b63"
+          }
+        }
+      },
+      {
+        "system": 14,
+        "page": 3,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          69,
+          604,
+          608,
+          1016,
+          1020,
+          1414
+        ],
+        "proposed_boundaries_crop_px": [
+          70,
+          606,
+          1018,
+          1413
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_14_skeleton.png",
+            "sha256": "f08153185d38e11ae73aa222707c6ee6768e8e34f7d0159a615fe2c7f010bfdb"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_14_geometry.png",
+            "sha256": "656992772dcd0e8b79cbff21c008dab13eb0b6a79d5aee000088633b8983c7c5"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_14_comparison.png",
+            "sha256": "f0ac68cfeca93cf9e4c32592077c9b1a3169300cbf4dbd2739e401df0336edb9"
+          }
+        }
+      },
+      {
+        "system": 15,
+        "page": 3,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          76,
+          588,
+          591,
+          970,
+          973,
+          1423
+        ],
+        "proposed_boundaries_crop_px": [
+          78,
+          590,
+          971,
+          1421
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_15_skeleton.png",
+            "sha256": "a86c523fcfc3d7355fdb4926f25dab21993d0eff9a868ea5911a310150e6cff1"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_15_geometry.png",
+            "sha256": "bff8f9a34017d0ce3b87c96d05f106679d707ca57ff29d92842c8b1ca3523900"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_15_comparison.png",
+            "sha256": "7e2e5a0a42fcfbb0aea6d889eeb57a3a1b145f7f53dadd32486d0e1c08a45aeb"
+          }
+        }
+      },
+      {
+        "system": 16,
+        "page": 4,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          49,
+          613,
+          614,
+          954,
+          954,
+          1392
+        ],
+        "proposed_boundaries_crop_px": [
+          50,
+          614,
+          955,
+          1393
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_16_skeleton.png",
+            "sha256": "283daa582e20e09bac0151dbeefe6d497272199887b987f5ce95b2efce32c96d"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_16_geometry.png",
+            "sha256": "ca260209cae0ab58099e4c2725aafd431944f06f5bc7ba8a0ce9c794a6bd793e"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_16_comparison.png",
+            "sha256": "b8907356a034a6026c1f463737b07aa40972c9be602e9707aa4bc8b81ca54797"
+          }
+        }
+      },
+      {
+        "system": 17,
+        "page": 4,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          45,
+          566,
+          979,
+          1391
+        ],
+        "proposed_boundaries_crop_px": [
+          45,
+          567,
+          980,
+          1391
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "confidence_counts": {
+          "high": 4,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": false,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_17_skeleton.png",
+            "sha256": "d2b1e793e06ac5d6b737c04143f220215518bd216395657bc40ddf665c312b9a"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_17_geometry.png",
+            "sha256": "a342e030fcde72e6c77001276fde7eceafdb21977fcc6bc34eb0397a28a33ffe"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_17_comparison.png",
+            "sha256": "14b9a0578f1e989995193f3018a6810002e34a132299aae61f6572a79a27fba5"
+          }
+        }
+      },
+      {
+        "system": 18,
+        "page": 4,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          43,
+          557,
+          557,
+          987,
+          988,
+          1388
+        ],
+        "proposed_boundaries_crop_px": [
+          45,
+          558,
+          988,
+          1388
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          2,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_18_skeleton.png",
+            "sha256": "f3106c0ed21cd81bcc889d5ef28f2fcc34ad7a239d5e0de67a41650edb885bff"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_18_geometry.png",
+            "sha256": "960cb54ec5275a4d0af0214c46d798f8d02f117af1adc241dd00661620c5d9a4"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_18_comparison.png",
+            "sha256": "2295370d9ca5e26c4098a442759de0a31684ac2f514093617dd83ca15bd1c67c"
+          }
+        }
+      },
+      {
+        "system": 19,
+        "page": 4,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          42,
+          478,
+          784,
+          1077,
+          1078,
+          1386
+        ],
+        "proposed_boundaries_crop_px": [
+          43,
+          478,
+          785,
+          1079,
+          1386
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "confidence_counts": {
+          "high": 6,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_19_skeleton.png",
+            "sha256": "08631cc4ba0a76042674f7bf731edffaf95ed1d545e447e7d3cbba7b93855a55"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_19_geometry.png",
+            "sha256": "e989e52f2c9a3359eac501c699278efe4fb3cb5564d0f7cfa1c9c68f354c8372"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_19_comparison.png",
+            "sha256": "a61ce963ab01880d5b4d4fa33cb82b70bf2d6c8a4adebd38ea15a56b7fe8e393"
+          }
+        }
+      },
+      {
+        "system": 20,
+        "page": 4,
+        "coordinate_space": "system_crop_px",
+        "candidate_boundaries_crop_px": [
+          43,
+          457,
+          458,
+          781,
+          782,
+          1107,
+          1109,
+          1294,
+          1380
+        ],
+        "proposed_boundaries_crop_px": [
+          43,
+          458,
+          782,
+          1109,
+          1296,
+          1380
+        ],
+        "candidate_to_nearest_proposal_delta_px": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "confidence_counts": {
+          "high": 9,
+          "medium": 0,
+          "low": 0
+        },
+        "requires_deep_review": true,
+        "disagreement_boundary_indices": [],
+        "layers": {
+          "skeleton": {
+            "path": "frame_geometry/system_20_skeleton.png",
+            "sha256": "85112a6ad8877c31bd6628d1e5b14d2991a62264726e92f6aee321361a9a1527"
+          },
+          "geometry_evidence": {
+            "path": "frame_geometry/system_20_geometry.png",
+            "sha256": "2846fd4b824b15eaa3a6230ecec50f17cfccfba8e7d3a83f45d3cb4867a8f558"
+          },
+          "comparison": {
+            "path": "frame_geometry/system_20_comparison.png",
+            "sha256": "75de779f6a2dd2b9dc848d34f90ee6cedfe5bbe1dcd0ee6b4b21c6a290fff9c0"
+          }
+        }
+      }
+    ]
+  }
+}

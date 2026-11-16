@@ -1,0 +1,9 @@
+# Partial Phase 2 continuation — version 2
+
+Current authorization and every manifest file/input digest matched. The canonical verify_resume checkpoint validator passed. Phase 2 preflight passed for 30 physical bars and three readers. The first preflight invocation used an absolute review argument and was rejected as Unsafe evidence path; the corrected piece-relative argument passed. No evidence was changed to obtain that pass.
+
+The staged Phase 1 inventory, ten prior answers and six prior audit units are preserved byte-exact. P002 correspondence and original XML MARKS/ROUTE were inspected for all three readers, adding six units with complete original measure XML and event references. Fourteen bounded P002 priority answers were added, giving 24/711 answers. The new files do not overwrite staged partials.
+
+P002 findings: corrupted reader timing/voices and octave positions, absent pedal/fingerings, unsupported articulations, misanchored slurs, a spurious SmartScore tuplet, incorrect C#4 versus printed C natural, and supported low F#2/high D6/terminal chord readings. Exact rapid-run timing and some attachments remain provisional. These are musical uncertainties for the final human review; they do not justify a technical repair or an immediate human stop. The correspondence/marks units do not claim a completed note correction audit. The unanswered P002 questions remain unanswered.
+
+Remaining: 687 priority questions; correspondence and original-reader MARKS/ROUTE at P003–P030; full omissions/reconciliation and Phase 2 freeze; independent Phase 3 audit/freeze; supported corrections; all delivery checks and packaging. Astra owns this work. Phase 2 remains incomplete, and neither the candidate nor later-phase request has been read. No external interruption, capacity limit, technical failure or required human decision is asserted as the cause of this checkpoint.

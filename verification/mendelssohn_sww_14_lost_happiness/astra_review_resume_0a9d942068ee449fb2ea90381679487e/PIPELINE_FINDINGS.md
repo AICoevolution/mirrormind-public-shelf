@@ -1,0 +1,3 @@
+# Pipeline findings
+
+The initial candidate had no direction, notation, beam, tie or repeat-barline payload. The audit restored these through an explicit source specification. A preserved scoped P048 map was mistakenly treated as complete by an earlier consolidation; the continuation supplied the missing full-bar map. Original evidence remains unchanged. MARKS omits fingering/voice-word tokens but preserves those XML payloads through Apply. Production rendering has bounded rest/text/fingering placement issues recorded in human attention. No controller, source candidate or production code was modified.

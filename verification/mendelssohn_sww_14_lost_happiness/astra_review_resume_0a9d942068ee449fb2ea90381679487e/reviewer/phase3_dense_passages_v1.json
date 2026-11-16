@@ -1,0 +1,36 @@
+{
+  "schema": "astra_phase3_dense_inspection.v1",
+  "bars": [
+    55,
+    59
+  ],
+  "candidate_melody": "C5 B4 C5 G4 F5 Eb5 D5 C5 in each bar; all eight pitches match direct print order. Candidate sixteenth timing is retained provisionally, not certified from an ambiguous beam count.",
+  "supported_corrections": [
+    "P055 lower first accompaniment C4/Eb4 at 1/4 eighth and 3/4 sixteenth; remove the candidate late triplet interpretation.",
+    "P055 bass G3 at q1 ties into P056 bass G3 q0; restore the omitted tie.",
+    "P059 lower first accompaniment C4/Eb4 chord, not C4 alone. Second accompaniment F4 at5/4 and7/4, not D4 at5/4.",
+    "P059 extra simultaneous bass G3 lane and F3 q1 unsupported. No distinct second bass notehead is visible; do not invent a repeated bass attack. Retain initial G3 quarter provisionally and an unprinted inactive gap pending human duration check."
+  ],
+  "human_questions": [
+    {
+      "id": "DENSE-RHYTHM-055-059",
+      "address": "P055/P059 upper melody",
+      "question": "Confirm beam-derived durations of eight rapid melody notes against the two-quarter bass frame.",
+      "provisional_treatment": "Retain candidate eight sixteenth-note attacks, with no new tuplet inference.",
+      "human_outcome": null
+    },
+    {
+      "id": "P059-BASS-DURATION",
+      "address": "P059 lower bass q0",
+      "question": "Confirm initial G3 sustain and whether any second bass attack is actually printed.",
+      "provisional_treatment": "Keep first G3 quarter; remove unprinted duplicated lane and second attack; represent unprinted remainder by forward, not a visible rest.",
+      "human_outcome": null
+    }
+  ],
+  "evidence": [
+    "reviewer/system_10.png",
+    "reviewer/P055_rhythm.png",
+    "reviewer/phase2_audit_p59_answers_v1.json"
+  ],
+  "complete_phase3": false
+}

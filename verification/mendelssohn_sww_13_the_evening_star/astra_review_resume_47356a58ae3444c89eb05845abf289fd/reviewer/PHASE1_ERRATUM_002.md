@@ -1,0 +1,3 @@
+# Additive rhythm erratum during Phase 3
+
+Focused source-pixel inspection of P053 and P061 supersedes the provisional grace wording in Phases 1–2. P053 F5 at q1.5 is a plain quarter, followed by measured Eb5 eighth at q2.5. P061 Ab4 at q0 and F4 at q1.5 are plain quarters, followed by measured G4 at q1 and Eb4 at q2.5, each an eighth. These have ordinary-sized heads and no grace slash; no tuplet ratio is printed. Evidence: phase3_P053_small_note.png and phase3_P061_small_notes.png. P031/P055 genuine small grace notes retain their provisional unslashed treatment. Earlier frozen files are retained unchanged. This is a direct print correction, not a duration-balancing inference.

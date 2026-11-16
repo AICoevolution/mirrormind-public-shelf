@@ -1,0 +1,3 @@
+# Independent Phase 1 print inventory
+
+Reviewed both full pages and all ten system crops independently. Thirty physical bars, no pickup or partial, common time, three sharps, G2/F4 without changes. Frame boundaries agree. All system inventories, printed text, pedal spans, slurs, ties, articulation and fingerings are recorded in phase1_inventory.json and bound print crops. No repeats/navigation; final heavy double bar. Two local interpretive questions are retained without claiming certainty. No reader, candidate, ensemble or later-phase request accessed. This freezes the print inventory only, not a delivery approval.

@@ -1,0 +1,625 @@
+{
+  "schema": "astra_review_errata.v1",
+  "id": "PHASE3-ERRATA-002",
+  "reason": "Derived comparison helper accidentally re-executed the first-scope rest-template initializer when appending its comparison code. Its catch-all P068/P069 rest pattern was incorrectly assigned to later scopes. The musical rest lists were correctly entered earlier in those scratch scripts but overwritten before serialization.",
+  "superseded": [
+    "phase3_source_attacks_additional_v2.json printed_rests",
+    "phase3_source_attacks_additional_v3.json printed_rests",
+    "rest-only findings in phase3_candidate_comparison_additional_v2/v3.json and corresponding phase3_findings_additional_v2/v3.json",
+    "phase3_attack_rest_consolidation_v1.json printed_rests for named bars",
+    "phase3_all_event_comparison_v1.json rest comparisons",
+    "phase3_ensemble_recheck_partial_v1.json rest claim assessments"
+  ],
+  "affected_bars": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    37,
+    41,
+    42,
+    43,
+    45,
+    48,
+    49,
+    50,
+    52,
+    65,
+    66,
+    70,
+    71
+  ],
+  "correction": "Use phase3_attack_rest_consolidation_v2.json for all source attacks/rests. Pitched-attack data unchanged. Prior evidence preserved, never used as a final correction specification.",
+  "corrected_rests": {
+    "7": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "3/2",
+        "duration": "1/2"
+      }
+    ],
+    "8": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      }
+    ],
+    "9": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "melody",
+        "onset": "1",
+        "duration": "1/2"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1",
+        "duration": "1"
+      }
+    ],
+    "10": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "0",
+        "duration": "1"
+      }
+    ],
+    "11": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "12": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      }
+    ],
+    "25": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "26": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "27": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "28": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      }
+    ],
+    "29": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "30": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "31": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "37": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "0",
+        "duration": "1"
+      }
+    ],
+    "41": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      }
+    ],
+    "42": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "43": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "45": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "48": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "49": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "50": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "52": [
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "65": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "66": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "0",
+        "duration": "1/4"
+      },
+      {
+        "staff": 2,
+        "role": "lower_inner",
+        "onset": "1",
+        "duration": "1/4"
+      }
+    ],
+    "70": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "3/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "3/2",
+        "duration": "1/2"
+      }
+    ],
+    "71": [
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 1,
+        "role": "upper_inner",
+        "onset": "1",
+        "duration": "1"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1/2",
+        "duration": "1/2"
+      },
+      {
+        "staff": 2,
+        "role": "bass",
+        "onset": "1",
+        "duration": "1"
+      }
+    ]
+  },
+  "human_outcome": null
+}

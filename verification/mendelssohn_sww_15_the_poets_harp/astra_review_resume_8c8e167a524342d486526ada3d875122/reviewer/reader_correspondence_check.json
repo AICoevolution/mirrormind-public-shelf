@@ -1,0 +1,27 @@
+{
+  "schema": "astra_reader_correspondence_check.v1",
+  "complete": true,
+  "physical_bars": 73,
+  "readers": [
+    "Audiveris",
+    "PlayScore",
+    "SmartScore"
+  ],
+  "verified_reader_bar_pairs": 219,
+  "audit_units": 438,
+  "mapping": "All original-reader XML ordinals/raw labels1..73 correspond to physicalP001..P073. Content/timing/clef-reading errors are musical findings, not mapping changes.",
+  "evidence": [
+    "reviewer/reader_xml_binding_check.json",
+    "reviewer/phase2_audit_complete.json",
+    "reviewer/phase2_audit_final_reconciliation.json"
+  ],
+  "shared_blind_spots": [
+    "Implicit sixth-quarter accompaniment timing and cross-staff continuity",
+    "Missing running notes and phantom rest lanes",
+    "Slur ownership/endpoints and fingering substitutions",
+    "Cresc./rit. dashes read as articulations",
+    "Bass-clef misreading in Audiveris later systems",
+    "Pedal signs, exact fingering anchors and expressive marks"
+  ],
+  "human_outcome": null
+}

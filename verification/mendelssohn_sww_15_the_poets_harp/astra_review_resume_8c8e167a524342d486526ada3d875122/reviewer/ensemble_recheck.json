@@ -1,0 +1,55 @@
+{
+  "schema": "astra_ensemble_recheck.v1",
+  "complete": true,
+  "candidate_xml_sha256": "ae778211d2f55d7a05b4df06048bc22078aa89507077740391c8fe40b978d368",
+  "candidate_api_sha256": "fdd9c9c1e2a63b9de7c4ae66954d7a7e197a884c3d1ac16e09091ce1a1e5341b",
+  "counts": {
+    "candidate_events": 1397,
+    "xml_notes": 1557,
+    "observations": 5709,
+    "provenance_records": 1466,
+    "event_provenance": 1397,
+    "region_summaries": 69,
+    "disagreement_items": 1268,
+    "duration_items": 146,
+    "physical_bars": 73,
+    "systems": 34
+  },
+  "source_bindings": [
+    {
+      "source": "readers",
+      "path": "reader_claims.json",
+      "expected": "17b777197e21e1a8de83d006e7d63d09c296942fb111918f84c6941e475f6695",
+      "actual": "17b777197e21e1a8de83d006e7d63d09c296942fb111918f84c6941e475f6695",
+      "status": "PASS"
+    },
+    {
+      "source": "LEGATO",
+      "path": "source_observations/legato/observations.json",
+      "expected": "c226b26c26d1b524806cb5e8c3e3d563780e2e79a32e052422084deda30a90a9",
+      "actual": "c226b26c26d1b524806cb5e8c3e3d563780e2e79a32e052422084deda30a90a9",
+      "status": "PASS"
+    }
+  ],
+  "findings": [
+    "All1397selected pitches are traceable to their provenance selections; that does not make them musicallycorrect.",
+    "Retained69regional records including66readers_musical_uncertainty and3cross_staff_voice, withoriginal indices/hash/content.",
+    "Crossstaff folding at22/66/72 audited separately inAPI/ledger andXML. XML already restores9notatedstaff values; P022two andP066sixnotes have correctstaff2. P072E4at5/2 still requiresprintedE3staff2. Preserve correct placements, normalize voices.",
+    "All1268disagreementitems, resolved or unresolved, compared to independentprint including complete alternatives.",
+    "All5709observationclaims compared, including excludedattacks;1451matchpitch/onset/duration/staffmembers,4258differ. Matching does not certify MARKS orvoice/chordidentity.",
+    "Only printedtieP014 quarter\u2192eighth accepted. AudiverisP025 tie andP054\u2192P057 tie are phrase/slur misclassifications.",
+    "Empty MARKS and straight ROUTE checked against fullprint inventory; restore notation andterminalbarline, no repeats invented.",
+    "All146durationrecords reviewed. Actualoverflows33/69 are phantomrests; underfull regions are missingattacks except independently documented unprinted silence.",
+    "Source models are fallible claims, no voting. Ordinary damagedprint uncertainties retained in phase2_human_attention with provisional treatment."
+  ],
+  "evidence": {
+    "reviewer/phase3_all_observations_recheck.json": "968738ada723c8be0b2637d8e9a4849df28c3f1b439ba9b0d452175bec18934f",
+    "reviewer/phase3_all_provenance_recheck.json": "015c86ef9fe32670ff215b529a08e0ddcf501eb6b79d1da843a5fdc5a5a5196d",
+    "reviewer/phase3_all_disagreements_recheck.json": "29919a98c41a0b2bc63d8d68ef23c4144e2bd3553850d12c5e005110d7f93ee5",
+    "reviewer/phase3_duration_recheck.json": "91465899bb3056334b1e7ee266b5248a93951b68a23f99be82565b7a69e654c7",
+    "reviewer/phase3_xml_ledger_binding.json": "ab31e8bdd9e20dec63242d4f5e7229ae473e5c4d934c63e79d2a898c5a99e6cd",
+    "reviewer/phase3_print_basis.json": "a881185750272c393ad18b6895bd286725edee9b53eab458eaa4212f638e8c1f",
+    "reviewer/phase3_voice_topology_plan.json": "37f2547ff401ef4336f6e6a598b63abd451a5eeffc7dcbe2baaf23c6d048b9e0"
+  },
+  "human_outcome": null
+}

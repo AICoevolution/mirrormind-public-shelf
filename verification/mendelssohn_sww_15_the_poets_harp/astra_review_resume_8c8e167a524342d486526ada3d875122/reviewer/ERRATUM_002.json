@@ -1,0 +1,76 @@
+{
+  "schema": "astra_phase3_erratum.v1",
+  "id": "ERRATUM-002",
+  "frozen": true,
+  "human_outcome": null,
+  "reason": "Print-to-render application check found default side/stem rules inconsistent with already audited print: P007 accompaniment phrase above running line, P020/P021/P061/P062 lower chord phrases above; P072 running upper staff stems down and lower staff stems up. These are explicit XML application corrections, not a new pitch/timing reading.",
+  "changes": [
+    {
+      "bar": 7,
+      "member": "P007-print-006",
+      "before_xml": "<note id=\"P007-print-006\">\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>20</duration>\n        <voice>2</voice>\n        <type>16th</type>\n        <time-modification>\n          <actual-notes>3</actual-notes>\n          <normal-notes>2</normal-notes>\n          <normal-type>16th</normal-type>\n        </time-modification>\n        <stem>up</stem>\n        <staff>2</staff>\n        <beam number=\"1\">begin</beam>\n        <beam number=\"2\">begin</beam>\n        <notations>\n          <slur type=\"start\" number=\"3\" placement=\"below\" orientation=\"under\" />\n          <technical>\n            <fingering placement=\"below\">3</fingering>\n          </technical>\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P007-print-006\">\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>20</duration>\n        <voice>2</voice>\n        <type>16th</type>\n        <time-modification>\n          <actual-notes>3</actual-notes>\n          <normal-notes>2</normal-notes>\n          <normal-type>16th</normal-type>\n        </time-modification>\n        <stem>up</stem>\n        <staff>2</staff>\n        <beam number=\"1\">begin</beam>\n        <beam number=\"2\">begin</beam>\n        <notations>\n          <slur type=\"start\" number=\"3\" placement=\"above\" orientation=\"over\" />\n          <technical>\n            <fingering placement=\"below\">3</fingering>\n          </technical>\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 7,
+      "member": "P007-print-011",
+      "before_xml": "<note id=\"P007-print-011\">\n        <pitch>\n          <step>B</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>20</duration>\n        <voice>2</voice>\n        <type>16th</type>\n        <time-modification>\n          <actual-notes>3</actual-notes>\n          <normal-notes>2</normal-notes>\n          <normal-type>16th</normal-type>\n        </time-modification>\n        <stem>up</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <beam number=\"2\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"3\" placement=\"below\" orientation=\"under\" />\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P007-print-011\">\n        <pitch>\n          <step>B</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>20</duration>\n        <voice>2</voice>\n        <type>16th</type>\n        <time-modification>\n          <actual-notes>3</actual-notes>\n          <normal-notes>2</normal-notes>\n          <normal-type>16th</normal-type>\n        </time-modification>\n        <stem>up</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <beam number=\"2\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"3\" placement=\"above\" orientation=\"over\" />\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 20,
+      "member": "P020-print-013",
+      "before_xml": "<note id=\"P020-print-013\">\n        <chord />\n        <pitch>\n          <step>C</step>\n          <alter>1</alter>\n          <octave>4</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"4\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P020-print-013\">\n        <chord />\n        <pitch>\n          <step>C</step>\n          <alter>1</alter>\n          <octave>4</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"4\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 20,
+      "member": "P020-print-020",
+      "before_xml": "<note id=\"P020-print-020\">\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"4\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n    ",
+      "after_xml": "<note id=\"P020-print-020\">\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"4\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n    "
+    },
+    {
+      "bar": 21,
+      "member": "P021-print-004",
+      "before_xml": "<note id=\"P021-print-004\">\n        <chord />\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"5\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P021-print-004\">\n        <chord />\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"5\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 21,
+      "member": "P021-print-026",
+      "before_xml": "<note id=\"P021-print-026\">\n        <chord />\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"stop\" number=\"5\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n        </notations>\n      </note>\n    ",
+      "after_xml": "<note id=\"P021-print-026\">\n        <chord />\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"stop\" number=\"5\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n        </notations>\n      </note>\n    "
+    },
+    {
+      "bar": 61,
+      "member": "P061-print-019",
+      "before_xml": "<note id=\"P061-print-019\">\n        <pitch>\n          <step>C</step>\n          <alter>1</alter>\n          <octave>4</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">begin</beam>\n        <notations>\n          <slur type=\"start\" number=\"2\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P061-print-019\">\n        <pitch>\n          <step>C</step>\n          <alter>1</alter>\n          <octave>4</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">begin</beam>\n        <notations>\n          <slur type=\"start\" number=\"2\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 61,
+      "member": "P061-print-023",
+      "before_xml": "<note id=\"P061-print-023\">\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"2\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n    ",
+      "after_xml": "<note id=\"P061-print-023\">\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <beam number=\"1\">end</beam>\n        <notations>\n          <slur type=\"stop\" number=\"2\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n    "
+    },
+    {
+      "bar": 62,
+      "member": "P062-print-004",
+      "before_xml": "<note id=\"P062-print-004\">\n        <chord />\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"3\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      ",
+      "after_xml": "<note id=\"P062-print-004\">\n        <chord />\n        <pitch>\n          <step>G</step>\n          <alter>1</alter>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"start\" number=\"3\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n          <technical>\n            <fingering placement=\"below\">1</fingering>\n          </technical>\n        </notations>\n      </note>\n      "
+    },
+    {
+      "bar": 62,
+      "member": "P062-print-026",
+      "before_xml": "<note id=\"P062-print-026\">\n        <chord />\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"stop\" number=\"3\" placement=\"below\" orientation=\"under\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n        </notations>\n      </note>\n    ",
+      "after_xml": "<note id=\"P062-print-026\">\n        <chord />\n        <pitch>\n          <step>A</step>\n          <octave>3</octave>\n        </pitch>\n        <duration>60</duration>\n        <voice>3</voice>\n        <type>eighth</type>\n        <stem>down</stem>\n        <staff>2</staff>\n        <notations>\n          <slur type=\"stop\" number=\"3\" placement=\"above\" orientation=\"over\" />\n          <articulations>\n            <staccato placement=\"below\" />\n          </articulations>\n        </notations>\n      </note>\n    "
+    }
+  ],
+  "evidence": [
+    "reviewer/print_system_04.png",
+    "reviewer/print_system_10.png",
+    "reviewer/print_system_30.png",
+    "reviewer/print_system_34.png",
+    "validation/production_render_v2/report.json"
+  ]
+}

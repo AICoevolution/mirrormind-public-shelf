@@ -1,0 +1,26 @@
+{
+  "schema": "astra_review_errata.v1",
+  "id": "PHASE3-ERRATA-003",
+  "reason": "Regional-summary prose used wrong octave/step names, inconsistent with the correctly preserved numeric source map.",
+  "affected_files": [
+    "reviewer/phase3_ensemble_recheck_partial_v1.json",
+    "reviewer/phase3_ensemble_recheck_partial_v2.json"
+  ],
+  "corrections": [
+    {
+      "provenance_source_index": 1013,
+      "bar": 60,
+      "correction": "Upper melody is C5 quarter at0 then B-natural4 quarter at1, not Eb5/D5. Source map MIDI72/71 is correct and unchanged."
+    },
+    {
+      "provenance_source_index": 1036,
+      "bar": 61,
+      "correction": "Upper initial quarter is C5, not Eb5. Source map MIDI72 is correct and unchanged."
+    }
+  ],
+  "evidence": [
+    "reviewer/system_11.png",
+    "reviewer/phase3_attack_rest_consolidation_v2.json"
+  ],
+  "human_outcome": null
+}

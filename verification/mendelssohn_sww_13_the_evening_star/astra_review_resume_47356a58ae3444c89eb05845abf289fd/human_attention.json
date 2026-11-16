@@ -1,0 +1,202 @@
+{
+  "schema": "astra_human_attention.v1",
+  "items": [
+    {
+      "id": "MUS-P015-SHARED",
+      "address": "P015, upper staff, q4, Bb4 melody/accompaniment",
+      "question": "Does the shared Bb4 require both independent line memberships?",
+      "provisional_treatment": "Retain both frozen target memberships at q4 and the same printed pitch/duration; playback preserves both events.",
+      "evidence": [
+        "reviewer/print_system_05.png",
+        "reviewer/phase3_target_core.json",
+        "validation/final/render/view_02.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false
+    },
+    {
+      "id": "MUS-GRACE-P031-P055",
+      "address": "P031/P055 opening upper grace and principal eighth",
+      "question": "Confirm the unslashed grace reading and intended performance realization.",
+      "provisional_treatment": "Retain the frozen unslashed grace reading. Playback uses the documented consumer default of dividing the first eighth equally between grace and principal; this is provisional performance, not a printed timing claim.",
+      "evidence": [
+        "reviewer/print_system_11.png",
+        "reviewer/print_system_19.png",
+        "validation/final/independent_playback.json",
+        "validation/final/render/view_04.png",
+        "validation/final/render/view_07.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false
+    },
+    {
+      "id": "FINGER-BRACKETS",
+      "address": "P025 accompaniment q4; P057/P059 accompaniment q1",
+      "question": "Confirm shared-thumb bracket semantics and the exact chord-member anchoring of the printed 1.",
+      "provisional_treatment": "Retain digit 1 on the lower member of each implicated dyad. The print brackets are preserved in source images; their exact graphical bracket form is not reproduced in the primary.",
+      "evidence": [
+        "reviewer/print_system_09.png",
+        "reviewer/print_system_19.png",
+        "reviewer/print_system_20.png",
+        "validation/final/render/view_03.png",
+        "validation/final/render/view_07.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false
+    },
+    {
+      "id": "VIEW-FINGER-SUBSTITUTIONS",
+      "address": "Printed substitutions throughout; examples P003 q0, P018 q3/q4.5, P048/P050 q3/q4.5",
+      "question": "Review the small stacked substitution digits and restore the printed connecting arches or equivalent clear substitution layout before publication.",
+      "provisional_treatment": "Preserve technical/fingering substitution attributes and digit order; retain the current compact layout.",
+      "evidence": [
+        "reviewer/print_system_01.png",
+        "reviewer/print_system_06.png",
+        "reviewer/print_system_16.png",
+        "reviewer/print_system_17.png",
+        "validation/final/render/view_01.png",
+        "validation/final/render/view_02.png",
+        "validation/final/render/view_06.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false,
+      "category": "delivery_issue",
+      "classification": "viewer_presentation",
+      "issue_type": "ambiguous_notation",
+      "layer": "ENGRAVING",
+      "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+      "blocks_publication": true,
+      "reason_for_uncertainty": "Compact rendering stacks paired digits without reproducing the source substitution arch; a player could read alternatives instead of substitution.",
+      "review_safety_reason": "Noteheads, timing and pitches remain available; source arches and exact technical attributes permit a targeted human comparison.",
+      "display_context": {
+        "whole_view_usable": true,
+        "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+        "source_evidence": [
+          "reviewer/print_system_01.png",
+          "reviewer/print_system_06.png",
+          "reviewer/print_system_16.png",
+          "reviewer/print_system_17.png"
+        ],
+        "render_evidence": [
+          "validation/final/render/view_01.png",
+          "validation/final/render/view_02.png",
+          "validation/final/render/view_06.png"
+        ]
+      }
+    },
+    {
+      "id": "VIEW-SPARSE-RESTS",
+      "address": "P031/P055 accompaniment q0–3, lower staff",
+      "question": "Remove the viewer-generated extra dotted-half rest from the unprinted accompaniment silence while retaining the printed bass rest.",
+      "provisional_treatment": "Primary silence carriers are print-object=no and do not sound. The renderer still shows a second rest in these sparse passages. Retain the verified primary and flag the display discrepancy.",
+      "evidence": [
+        "reviewer/print_system_11.png",
+        "reviewer/print_system_19.png",
+        "validation/final/render/view_04.png",
+        "validation/final/render/view_07.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false,
+      "category": "delivery_issue",
+      "classification": "viewer_presentation",
+      "issue_type": "ambiguous_notation",
+      "layer": "ENGRAVING",
+      "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+      "blocks_publication": true,
+      "reason_for_uncertainty": "The extra rest may imply a separately printed resting line; the source shows only the bass rest here.",
+      "review_safety_reason": "The discrepancy is limited to silent rests. All 1195 pitched display members and all 1192 playback attacks independently match; the complete score is readable.",
+      "display_context": {
+        "whole_view_usable": true,
+        "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+        "source_evidence": [
+          "reviewer/print_system_11.png",
+          "reviewer/print_system_19.png"
+        ],
+        "render_evidence": [
+          "validation/final/render/view_04.png",
+          "validation/final/render/view_07.png"
+        ]
+      }
+    },
+    {
+      "id": "VIEW-P031-PHRASE",
+      "address": "P031 opening grace through P032 opening, upper phrase continuation",
+      "question": "Clarify the long phrase continuation so it reads as a slur rather than a straight tapering line.",
+      "provisional_treatment": "Retain the source-bound slur endpoints and current render; do not change the phrase reading to improve its shape.",
+      "evidence": [
+        "reviewer/print_system_11.png",
+        "validation/final/render/view_04.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false,
+      "category": "delivery_issue",
+      "classification": "viewer_presentation",
+      "issue_type": "ambiguous_notation",
+      "layer": "ENGRAVING",
+      "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+      "blocks_publication": true,
+      "reason_for_uncertainty": "The first system fragment is nearly straight and slopes through the melody area, creating a possible hairpin/slur misreading.",
+      "review_safety_reason": "Exact phrase endpoints, source curve and current screenshot are provided; pitches, note values, grace onset and playback remain independently checked.",
+      "display_context": {
+        "whole_view_usable": true,
+        "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+        "source_evidence": [
+          "reviewer/print_system_11.png"
+        ],
+        "render_evidence": [
+          "validation/final/render/view_04.png"
+        ]
+      }
+    },
+    {
+      "id": "VIEW-FOOTNOTE",
+      "address": "Opening performance note a), source page1 footnote",
+      "question": "Restore the source footnote label and its full explanatory text in the publication layout.",
+      "provisional_treatment": "Store the full printed footnote verbatim in the primary miscellaneous field and REVIEW.md. It does not alter written 12/8 note values.",
+      "evidence": [
+        "reviewer/frame_page_1.png",
+        "reviewer/phase1_inventory.md",
+        "validation/final/render/view_01.png"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false,
+      "category": "delivery_issue",
+      "classification": "viewer_presentation",
+      "issue_type": "word_staff_placement",
+      "layer": "ENGRAVING",
+      "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+      "blocks_publication": true,
+      "reason_for_uncertainty": "The production view does not display MusicXML miscellaneous fields, so this guidance is available in the report rather than inline.",
+      "review_safety_reason": "The full text and its source are available alongside the usable score; it is performance guidance, not missing pitch or timing data."
+    },
+    {
+      "id": "SEP-MARKS-LIMIT",
+      "address": "MARKS export: 308 fingerings and four direction-dashes elements; diagnostic normalization",
+      "question": "Verify unsupported MARKS content in the primary before using a standalone layer rebuild or editing these symbols through SEP.",
+      "provisional_treatment": "Keep the primary as authoritative. Actual MARKS Apply retains all tested counts and exact note/slur endpoints, but export warns that fingerings and dashes are outside its vocabulary; slur numbers and child order normalize.",
+      "evidence": [
+        "validation/final/exports.json",
+        "validation/final/marks_fidelity.json",
+        "validation/final/layer_roundtrip.json"
+      ],
+      "status": "UNRESOLVED",
+      "human_outcome": null,
+      "blocks_safe_continuation": false,
+      "category": "delivery_issue",
+      "classification": "sep_roundtrip",
+      "issue_type": "representation_loss",
+      "layer": "MARKS",
+      "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+      "blocks_publication": true,
+      "reason_for_uncertainty": "The exported layer cannot express every primary symbol, even though preservation logic retains them during this tested Apply.",
+      "review_safety_reason": "No Apply output replaces the primary. Original XML, complete ledgers, warnings and exact comparison outputs are bound."
+    }
+  ]
+}

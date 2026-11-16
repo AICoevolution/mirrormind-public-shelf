@@ -1,0 +1,19 @@
+{
+  "schema": "astra_phase3_notation_inspection.v1",
+  "complete": false,
+  "scope": "P032-P036 explicit rest/beam/clef/voice and missing-mark review",
+  "candidate_xml": "source_agent/UNVERIFIED_source.musicxml",
+  "source": "reviewer/system_06.png",
+  "rest_review": {
+    "32": "Lower sixteenth rests q0,q1 supported; upper inner q0 is sixteenth not eighth; second-beat upper inner quarter rest is unprinted filler. Melody final G4 is not rest.",
+    "33": "Lower accompaniment sixteenth rests q0,q1 supported; no upper rest.",
+    "34": "Lower accompaniment sixteenth rests q0,q1 supported; G3 half note no bass rest.",
+    "35": "Upper first-beat inner quarter rest is unprinted filler; upper inner q1 and lower q0,q1 sixteenth rests supported.",
+    "36": "Upper eighth rest q1 supported after clef change; lower inner sixteenth rests q0,q1 and bass quarter rest q1 supported."
+  },
+  "clef_review": "P036 F-clef on upper staff at q1 is correctly encoded by forward24, attributes, backup24 with divisions24. Prior upper clef treble and lower bass retained.",
+  "voice_topology": "For this scope use melody and independent inner voice on staff1, bass and independent accompaniment on staff2. Existing IDs5/6 and1/2 are reader relabelings, not different simultaneous lines. Do not merge bass with accompaniment.",
+  "beams": "Candidate XML has no beam elements in this scope. Print P033 melody four eighths continuous; P034 melody eighth+two sixteenths then two eighths separate groups; P035 dotted-eighth/sixteenth group then eighth pair; P036 final two sixteenths beamed. All accompaniment eighth+sixteenth pairs beam with second-beam backward hook; preserve upper and lower voice separation.",
+  "marks": "Candidate mark ledger and scoped XML notations are empty. Add P033 f; P036 p before late upper run; P033 upper slur through P035 q3/4 Ab4; P035 upper q1 G4 through P036 q0 C4; bass P035 q0 G3 through P036 q0 C3; P036 final C4/Db4 starts next-system upper phrase, far endpoint still requires candidate-phase check. Add print-grounded fingerings from Phase1 inventory with exact endpoint reconciliation; crowded member attachment remains provisional, not invented.",
+  "limits": "P031 and P037 continuation ends, exact fingering attachments, all other bar rest/beam/mark reviews, omissions and full ensemble recheck remain unfinished."
+}

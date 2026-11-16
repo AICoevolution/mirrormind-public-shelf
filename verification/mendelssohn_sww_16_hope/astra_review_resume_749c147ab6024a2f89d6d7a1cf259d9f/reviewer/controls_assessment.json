@@ -1,0 +1,109 @@
+{
+  "complete": true,
+  "assessment_scope": "Four supplied root controls; preserved duplicate failed cut-time control retained in original input",
+  "controls": [
+    {
+      "id": "CONTROL-OPENING-BASS",
+      "baseline_question_id": "0c7e7ee0549e",
+      "claim": "P001 lower staff opens in F clef on line 4.",
+      "evidence": {
+        "physical_bar": 1,
+        "page": 1,
+        "system": 1,
+        "bbox_px": [
+          279,
+          100,
+          960,
+          550
+        ],
+        "crop_path": "source_crops/bar_001.png",
+        "crop_sha256": "d5723b3ad2e5d29c89215a3082c5c58b559879a092d3dcce0becfac8cdc17cb8"
+      },
+      "original_verdict": "PASS",
+      "source_claim_preserved": "P001 lower staff opens in F clef on line 4.",
+      "astra_verdict": "PASS",
+      "finding": "Claim independently confirmed in the staged system crop.",
+      "review_evidence": [
+        "reviewer/print/system-001.png"
+      ]
+    },
+    {
+      "id": "CONTROL-SYSTEM-REPRINT",
+      "baseline_question_id": "d0ef82a7386a",
+      "claim": "P006 system opening lower staff F4 is a reprint of the clef already in force, not a new transition.",
+      "evidence": {
+        "physical_bar": 6,
+        "page": 1,
+        "system": 3,
+        "bbox_px": [
+          186,
+          920,
+          604,
+          1295
+        ],
+        "crop_path": "source_crops/bar_006.png",
+        "crop_sha256": "ef5810de22c45e109c61d0ccf0f4688715a6fc1eba1f98f7bf0c8ae2605155cf"
+      },
+      "original_verdict": "PASS",
+      "source_claim_preserved": "P006 system opening lower staff F4 is a reprint of the clef already in force, not a new transition.",
+      "astra_verdict": "FAILED_AS_WRITTEN",
+      "finding": "No F-clef glyph is visible at this system opening. The inherited F4 clef remains active, so there is no transition. Preserve original PASS but do not endorse the literal reprint claim.",
+      "review_evidence": [
+        "reviewer/print/system-003.png"
+      ]
+    },
+    {
+      "id": "CONTROL-THREE-SHARPS",
+      "baseline_question_id": "bfc3a3e8d8b5",
+      "claim": "Three-sharp key signature reprinted at P006; no key change.",
+      "evidence": {
+        "physical_bar": 6,
+        "page": 1,
+        "system": 3,
+        "bbox_px": [
+          186,
+          920,
+          604,
+          1295
+        ],
+        "crop_path": "source_crops/bar_006.png",
+        "crop_sha256": "ef5810de22c45e109c61d0ccf0f4688715a6fc1eba1f98f7bf0c8ae2605155cf"
+      },
+      "original_verdict": "PASS",
+      "source_claim_preserved": "Three-sharp key signature reprinted at P006; no key change.",
+      "astra_verdict": "PASS",
+      "finding": "Claim independently confirmed in the staged system crop.",
+      "review_evidence": [
+        "reviewer/print/system-003.png"
+      ]
+    },
+    {
+      "id": "CONTROL-FAILED-CUT-TIME",
+      "baseline_question_id": "3e0f798c4cbc",
+      "claim": "A new cut-time signature is printed at P029.",
+      "status": "preserved_failure",
+      "print_finding": "No meter glyph at P029. The common-time signature printed in P001 remains active.",
+      "evidence": {
+        "physical_bar": 29,
+        "page": 2,
+        "system": 10,
+        "bbox_px": [
+          875,
+          1625,
+          1345,
+          2035
+        ],
+        "crop_path": "source_crops/bar_029.png",
+        "crop_sha256": "c16c40dfd1717dad39516cffb239f40866ae5cff97693f4d54bc2725136d1041"
+      },
+      "original_verdict": "FAILED",
+      "source_claim_preserved": "A new cut-time signature is printed at P029.",
+      "astra_verdict": "FAILED",
+      "finding": "No new meter sign at P029; failure independently confirmed and preserved.",
+      "review_evidence": [
+        "reviewer/print/system-010.png"
+      ]
+    }
+  ],
+  "human_outcome": null
+}

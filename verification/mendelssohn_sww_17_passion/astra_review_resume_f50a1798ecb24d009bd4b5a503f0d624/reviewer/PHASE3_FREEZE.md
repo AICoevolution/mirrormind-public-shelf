@@ -1,0 +1,9 @@
+# Phase 3 independent candidate audit freeze
+
+All 55 physical bars and1872 candidate event records compared against independent print reading and original reader reconciliation. The full audit is phase3_event_audit.json;578 correction findings are in phase3_review.json. Pitch/onset/duration disagreements bind precise candidate IDs and print-derived event grids. All expressive marks, fingerings, articulation, phrases, ties and beam groupings require source-grounded restoration where missing or malformed. ROUTE is linear. Candidate XML has no explicit beam elements and the fused mark ledger is empty; neither is accepted as absence of printed notation.
+
+All1903 provenance records including regional summaries,980 disagreement entries and3228 quality observations have bound source references and print-grounded dispositions in ensemble_recheck.json. Exact1872 event-ledger records and2622 XML-note IDs agree. Nine duration-discrepancy regions reviewed as phantom-lane, voice, onset or omission findings, never as permission to pad/trim notes. P035 upper staff is printed blank and must stay blank. P054 lower passage requires full source-supported replacement; P009 missing lower sixteenths and P021 omitted upper material must be restored.
+
+Proposed musical-line topology recorded before correction in phase3_voice_topology.json, preserving independent lines across staff changes and short overlapping voices. Crowded chord-member fingering/curve attachment questions atP006,P014,P023–025,P054 remain provisional for final human verification. No immediate human decision is required; corrections and all delivery gates remain Astra-owned and unfinished.
+
+This freeze predates later-phase request access. No primary correction or delivery acceptance is claimed. Input hashes are phase3_hashes.json; artifact hashes are phase3_artifact_hashes.json. All prior staged evidence and Phase1/2 freezes preserved.

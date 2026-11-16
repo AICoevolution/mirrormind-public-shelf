@@ -1,0 +1,93 @@
+{
+  "schema": "astra_final_freeze.v2",
+  "status": "UNVERIFIED_REVIEW_COMPLETE",
+  "stage4_complete": true,
+  "stage5_complete": true,
+  "delivery_ready": true,
+  "metadata_contract": "reviewed_namecard.v1",
+  "delivery_contract": "omr_review_delivery.v2",
+  "primary_xml": "delivery_final/UNVERIFIED_Hope_v3.musicxml",
+  "primary_xml_sha256": "f1612c7a7d73245cae38115880d726be67c48b60b598717c71820a7e345bfbf6",
+  "human_readiness": {
+    "proper": {
+      "status": "PASS",
+      "evidence": [
+        "validation_final_v3/proper.json",
+        "validation_final_v3/primary_structure.json"
+      ]
+    },
+    "primary_playback": {
+      "status": "PASS",
+      "evidence": [
+        "validation_final_v3/independent_playback.json",
+        "delivery_final/layers_v3/analysis.json"
+      ]
+    },
+    "viewer_mapping": {
+      "status": "PASS",
+      "evidence": [
+        "validation_final_v3/viewer_mapping.json",
+        "correction_work/production_render_final_v3/report.json"
+      ]
+    },
+    "essential_notation_rendering": {
+      "status": "PASS_WITH_REVIEW",
+      "review_findings": [
+        "H-ENG-SPACING"
+      ],
+      "evidence": [
+        "validation_final_v3/essential_notation_rendering.json",
+        "validation_final_v3/cross_staff_beam_members.json",
+        "correction_work/production_render_final_v3/score_1200.png",
+        "correction_work/production_render_final_v3/score_760.png"
+      ]
+    },
+    "focused_visual_recheck": {
+      "status": "PASS_WITH_REVIEW",
+      "review_findings": [
+        "H-ENG-SPACING"
+      ],
+      "evidence": [
+        "validation_final_v3/focused_visual_recheck.json",
+        "correction_work/production_render_final_v3/score_1200.png",
+        "correction_work/production_render_final_v3/score_760.png"
+      ]
+    }
+  },
+  "layer_readiness": {
+    "primary_xml_sha256": "f1612c7a7d73245cae38115880d726be67c48b60b598717c71820a7e345bfbf6",
+    "CORE": {
+      "status": "PASS",
+      "evidence": [
+        "validation_final_v3/layer_checks.json",
+        "validation_final_v3/exact_slur_pairing_addendum.json"
+      ]
+    },
+    "MARKS": {
+      "status": "LIMITED",
+      "review_findings": [
+        "H-MARKS-PROJECTION"
+      ],
+      "evidence": [
+        "validation_final_v3/layer_checks.json",
+        "validation_final_v3/exact_slur_pairing_addendum.json"
+      ]
+    },
+    "ROUTE": {
+      "status": "PASS",
+      "evidence": [
+        "validation_final_v3/layer_checks.json"
+      ]
+    }
+  },
+  "delivery_issues": [
+    "H-MARKS-PROJECTION"
+  ],
+  "phase_freezes": {
+    "reviewer/PHASE1_FREEZE.md": "378e53073750a5c13c3a42ff6e5073b7aecdccb57192077122d7543496855c78",
+    "reviewer/PHASE2_FREEZE.md": "841606a2e26e46612144ead161258dfb418aa1b0157cdf60dad673d77673868f",
+    "reviewer/PHASE3_FREEZE.md": "f6db363cbcf14fda2be8eefb50a7a6c5aa757ea2c88fe6bc98acf1e562acf59d"
+  },
+  "human_outcome": null,
+  "publication_authorized": false
+}

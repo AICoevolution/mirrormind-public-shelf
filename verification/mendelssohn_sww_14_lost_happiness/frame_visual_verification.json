@@ -1,0 +1,276 @@
+{
+  "schema": "frame_visual_verification.v1",
+  "piece_id": "mendelssohn_sww_14_lost_happiness",
+  "authority": "print_only",
+  "source_pdf_sha256": "bbabe0c30c9ffccd2b56f9ba7629548431d5c9db686983bec88e2c635d283cda",
+  "pages_json_sha256": "d4f9e2f4256366ce6450c277ecbac1ea82a9bb3a413013301cf8fc669005a93a",
+  "physical_bar_count": 71,
+  "checks": [
+    {
+      "kind": "clef_change",
+      "print_claim": {
+        "physical_bar": 36,
+        "staff": "1",
+        "onset_q": "1",
+        "sign": "F",
+        "line": 4,
+        "system": 6,
+        "page": 1,
+        "crop_path": "source_crops/system_06.png",
+        "evidence_box_px": [
+          1390,
+          1785,
+          1443,
+          1830
+        ],
+        "region": "MID_BAR",
+        "source": "printed pixels",
+        "placement": "MID_REGION"
+      },
+      "checked": true,
+      "evidence": {
+        "page": 1,
+        "system": 6,
+        "bbox_px": [
+          1390,
+          1785,
+          1443,
+          1830
+        ],
+        "crop_path": "source_crops/system_06.png"
+      }
+    },
+    {
+      "kind": "clef_change",
+      "print_claim": {
+        "physical_bar": 44,
+        "staff": "1",
+        "onset_q": "3/2",
+        "sign": "G",
+        "line": 2,
+        "system": 8,
+        "page": 2,
+        "crop_path": "source_crops/system_08.png",
+        "evidence_box_px": [
+          586,
+          515,
+          630,
+          608
+        ],
+        "region": "MID_BAR",
+        "source": "printed pixels",
+        "placement": "MID_REGION"
+      },
+      "checked": true,
+      "evidence": {
+        "page": 2,
+        "system": 8,
+        "bbox_px": [
+          586,
+          515,
+          630,
+          608
+        ],
+        "crop_path": "source_crops/system_08.png"
+      }
+    },
+    {
+      "kind": "repeat_boundary",
+      "physical_bar": 8,
+      "print_claim": "Backward repeat after full first-ending bar P008; no forward dots at opening, repeat returns to opening.",
+      "checked": true,
+      "evidence": {
+        "page": 1,
+        "system": 2,
+        "bbox_px": [
+          680,
+          515,
+          708,
+          745
+        ],
+        "crop_path": "source_crops/system_02.png"
+      }
+    },
+    {
+      "kind": "opening_and_terminal_capacity",
+      "physical_bars": [
+        1,
+        8,
+        9,
+        71
+      ],
+      "print_claim": "No incomplete pickup or terminal bars. P001 has four melody eighths (2 quarters); P008 half-note melody (2); P009 quarter, eighth rest, two sixteenths (2); P071 held melody half note with accompaniment eighth, eighth rest, quarter rest (2). Pickup-plus-terminal pairing is not applicable.",
+      "checked": true,
+      "evidence": [
+        {
+          "page": 1,
+          "system": 1,
+          "crop_path": "source_crops/system_01.png"
+        },
+        {
+          "page": 1,
+          "system": 2,
+          "crop_path": "source_crops/system_02.png"
+        },
+        {
+          "page": 2,
+          "system": 12,
+          "crop_path": "source_crops/system_12.png"
+        }
+      ]
+    }
+  ],
+  "pickup_or_partial_bars": [],
+  "repeat_boundaries": [
+    {
+      "after_physical_bar": 8,
+      "flags": [
+        "REPEAT_END"
+      ],
+      "system": 2,
+      "crop_path": "source_crops/system_02.png"
+    }
+  ],
+  "clef_changes": [
+    {
+      "physical_bar": 36,
+      "staff": "1",
+      "onset_q": "1",
+      "sign": "F",
+      "line": 4,
+      "system": 6,
+      "page": 1,
+      "crop_path": "source_crops/system_06.png",
+      "evidence_box_px": [
+        1390,
+        1785,
+        1443,
+        1830
+      ],
+      "region": "MID_BAR",
+      "source": "printed pixels",
+      "placement": "MID_REGION"
+    },
+    {
+      "physical_bar": 44,
+      "staff": "1",
+      "onset_q": "3/2",
+      "sign": "G",
+      "line": 2,
+      "system": 8,
+      "page": 2,
+      "crop_path": "source_crops/system_08.png",
+      "evidence_box_px": [
+        586,
+        515,
+        630,
+        608
+      ],
+      "region": "MID_BAR",
+      "source": "printed pixels",
+      "placement": "MID_REGION"
+    }
+  ],
+  "split_bar_check": "Every system ends with a closing barline spanning both staves. No split physical bars or cadenzas.",
+  "meter_key_check": "Printed 2/4 and three flats at opening. No subsequent printed signature changes; natural/flat signs within bars are local accidentals.",
+  "system_counts": [
+    {
+      "system": 1,
+      "bars": [
+        1,
+        6
+      ],
+      "count": 6
+    },
+    {
+      "system": 2,
+      "bars": [
+        7,
+        12
+      ],
+      "count": 6
+    },
+    {
+      "system": 3,
+      "bars": [
+        13,
+        18
+      ],
+      "count": 6
+    },
+    {
+      "system": 4,
+      "bars": [
+        19,
+        24
+      ],
+      "count": 6
+    },
+    {
+      "system": 5,
+      "bars": [
+        25,
+        30
+      ],
+      "count": 6
+    },
+    {
+      "system": 6,
+      "bars": [
+        31,
+        36
+      ],
+      "count": 6
+    },
+    {
+      "system": 7,
+      "bars": [
+        37,
+        42
+      ],
+      "count": 6
+    },
+    {
+      "system": 8,
+      "bars": [
+        43,
+        48
+      ],
+      "count": 6
+    },
+    {
+      "system": 9,
+      "bars": [
+        49,
+        54
+      ],
+      "count": 6
+    },
+    {
+      "system": 10,
+      "bars": [
+        55,
+        59
+      ],
+      "count": 5
+    },
+    {
+      "system": 11,
+      "bars": [
+        60,
+        65
+      ],
+      "count": 6
+    },
+    {
+      "system": 12,
+      "bars": [
+        66,
+        71
+      ],
+      "count": 6
+    }
+  ],
+  "fingering_treatment": "Preserve all printed fingerings at their eventual note/chord-member addresses. Numerals 3 beneath beamed groups that denote triplets are rhythmic, not fingerings. Crowded fingerings remain provisional for musical and human review. Complete page evidence retained.",
+  "verification_status": "PREPARER_CHECKED_PENDING_INDEPENDENT_VERIFIER"
+}

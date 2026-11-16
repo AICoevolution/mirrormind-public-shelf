@@ -1,0 +1,891 @@
+{
+  "schema": "frame_verifier_response.v1",
+  "piece_id": "mendelssohn_sww_16_hope",
+  "request_sha256": "ac3584895041646e5a5562b904e1e6f53e71cf173d556bf257371ee06273b894",
+  "verifier": {
+    "provider": "CODEX",
+    "session_id": "2b109e479e6a4f4fa229d390ba584a68",
+    "edition_scope": "schirmer-1915-plate25496-op38-no4-5622268c21bbd771"
+  },
+  "verdict": "PASS",
+  "source_blindness_confirmed": true,
+  "geometry_assist_review": {
+    "manifest_sha256": "eb90665b431a4114e7172a98b3feebeb39e3bca64a08abbe5673848c22ae23c3",
+    "print_remains_authority": true,
+    "semantic_omr_content_not_used": true,
+    "systems": [
+      {
+        "system": 1,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Two regions. The stroke at crop x 815 extends through both five-line staves and the intervening space; neighboring cross-staff stems belong to the beamed figures. The two candidate detections at 814 and 816 describe this same slightly sloping barline, not an extra region. Opening and closing strokes are complete."
+      },
+      {
+        "system": 2,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Three regions. At crop x 666 and 969 the printed strokes cross both staves and the interstaff space. Nearby chord stems terminate at notes or beams. Candidate pairs 665/667 and 968/970 are staff-specific detections of the same two barlines."
+      },
+      {
+        "system": 3,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Four regions. Printed strokes at crop x 459, 753 and 1081 run through both staves and their gap, separately from adjacent chord stems. Paired candidate positions 458/461, 753/756 and 1081/1084 do not enclose additional music. The closing stroke is complete."
+      },
+      {
+        "system": 4,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Four regions. Crop x 455, 802 and 1080 each trace a continuous boundary through both staves and the gap; the adjacent beamed note stems remain within their own regions. Candidate pairs reflect the slight skew and thickness of single boundaries."
+      },
+      {
+        "system": 5,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Four regions. Crop x 487, 771 and 1089 cross both complete staves and the gap. Paired candidate detections identify individual slightly sloping barlines, not narrow additional bars; no stem is counted as a boundary."
+      },
+      {
+        "system": 6,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Three regions. Crop x 547 and 975 are continuous through the staves and their intervening space. The pairs 547/548 and 976/976 are redundant detections of these boundaries, separate from the nearby chord stems. Both system ends close."
+      },
+      {
+        "system": 7,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Three regions. Crop x 527 and 897 correspond to the printed interstaff barline strokes, independently of nearby note stems. Red geometry and blue proposed boundaries identify the same printed boundaries."
+      },
+      {
+        "system": 8,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Two regions. Crop x 612 crosses all five lines of each staff and the space between them; the doubled geometry detection at 612 is the same stroke. The late cross-staff arpeggio contains note stems and beams, not another barline."
+      },
+      {
+        "system": 9,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Two regions. The stroke at crop x 759 crosses both staves and the gap, while adjacent rising and falling arpeggio stems end at their beams. Candidate positions 758/760 describe this single skewed stroke. The closing boundary is complete."
+      },
+      {
+        "system": 10,
+        "pixel_check_complete": true,
+        "candidate_verdict": "CONFIRMED",
+        "deep_review_complete": true,
+        "explanation_plain": "Three regions. Crop x 740 and 1180 cross both staves and the interstaff space, separately from the flourish and chord stems. The final thin-plus-thick barline is one closing boundary. A magnified pixel check finds proposed x 1356 inside its thick black stroke throughout both staves and the gap; candidate x 1360 is another position within that same thick stroke, so no move is needed."
+      }
+    ]
+  },
+  "printed_physical_bar_count": 30,
+  "human_summary": "Independent inspection of both full pages, all ten system crops, all thirty bar-detail crops and all supplied geometry and crop-boundary layers confirms thirty complete common-time regions. The proposed physical boundaries and opening clefs agree with the print. No later clef, key or meter change, pickup, split bar, repeat, ending or route mark is printed. Essential notation, including slurs, dynamics and pedal brackets, is complete within the system crops. One nonblocking fingering-only limitation remains: the top of the upper-staff finger number 5 in P008 touches the system 3 top crop edge at page 1, x 1167\u20131176, y 919\u2013933; the full-page image preserves it. Only authorized print/frame inputs and nonsemantic geometry assistance were accessed; no reader, candidate, repair or prior verifier material was used.",
+  "clef_verification": {
+    "opening": [
+      {
+        "staff": 1,
+        "sign": "G",
+        "line": 2,
+        "clef_plain": "treble clef",
+        "system": 1,
+        "crop_path": "source_crops/system_01.png",
+        "where_plain": "Upper staff at the opening of system 1",
+        "evidence_bbox_px": [
+          171,
+          136,
+          207,
+          229
+        ]
+      },
+      {
+        "staff": 2,
+        "sign": "F",
+        "line": 4,
+        "clef_plain": "bass clef",
+        "system": 1,
+        "crop_path": "source_crops/system_01.png",
+        "where_plain": "Lower staff at the opening of system 1",
+        "evidence_bbox_px": [
+          173,
+          320,
+          209,
+          361
+        ]
+      }
+    ],
+    "changes": [],
+    "printed_change_count": 0,
+    "no_other_changes_visible": true,
+    "matches_proposed_frame": true,
+    "summary_plain": "The upper staff opens in treble clef and the lower staff in bass clef. Every subsequent system restates those clefs. No clef changes or cautionary clef changes are printed anywhere."
+  },
+  "systems": [
+    {
+      "system": 1,
+      "page": 1,
+      "crop_path": "source_crops/system_01.png",
+      "crop_width_px": 1430,
+      "crop_height_px": 450,
+      "printed_region_count": 2,
+      "barline_boundaries_x_px": [
+        164,
+        815,
+        1395
+      ],
+      "regions": [
+        {
+          "id": "P001",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            164,
+            0,
+            815,
+            450
+          ],
+          "review_class": "NOTEWORTHY",
+          "flags": [
+            "OPENING_SIGNATURE"
+          ],
+          "features_plain": [
+            "At the opening: treble and bass clefs, three sharps and common time"
+          ]
+        },
+        {
+          "id": "P002",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            815,
+            0,
+            1395,
+            450
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 2,
+      "page": 1,
+      "crop_path": "source_crops/system_02.png",
+      "crop_width_px": 1430,
+      "crop_height_px": 360,
+      "printed_region_count": 3,
+      "barline_boundaries_x_px": [
+        66,
+        666,
+        969,
+        1397
+      ],
+      "regions": [
+        {
+          "id": "P003",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            66,
+            0,
+            666,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P004",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            666,
+            0,
+            969,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P005",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            969,
+            0,
+            1397,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 3,
+      "page": 1,
+      "crop_path": "source_crops/system_03.png",
+      "crop_width_px": 1430,
+      "crop_height_px": 375,
+      "printed_region_count": 4,
+      "barline_boundaries_x_px": [
+        71,
+        459,
+        753,
+        1081,
+        1401
+      ],
+      "regions": [
+        {
+          "id": "P006",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            71,
+            0,
+            459,
+            375
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P007",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            459,
+            0,
+            753,
+            375
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P008",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            753,
+            0,
+            1081,
+            375
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P009",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            1081,
+            0,
+            1401,
+            375
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 4,
+      "page": 1,
+      "crop_path": "source_crops/system_04.png",
+      "crop_width_px": 1430,
+      "crop_height_px": 370,
+      "printed_region_count": 4,
+      "barline_boundaries_x_px": [
+        75,
+        455,
+        802,
+        1080,
+        1406
+      ],
+      "regions": [
+        {
+          "id": "P010",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            75,
+            0,
+            455,
+            370
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P011",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            455,
+            0,
+            802,
+            370
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P012",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            802,
+            0,
+            1080,
+            370
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P013",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            1080,
+            0,
+            1406,
+            370
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 5,
+      "page": 1,
+      "crop_path": "source_crops/system_05.png",
+      "crop_width_px": 1430,
+      "crop_height_px": 355,
+      "printed_region_count": 4,
+      "barline_boundaries_x_px": [
+        81,
+        487,
+        771,
+        1089,
+        1410
+      ],
+      "regions": [
+        {
+          "id": "P014",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            81,
+            0,
+            487,
+            355
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P015",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            487,
+            0,
+            771,
+            355
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P016",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            771,
+            0,
+            1089,
+            355
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P017",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            1089,
+            0,
+            1410,
+            355
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 6,
+      "page": 2,
+      "crop_path": "source_crops/system_06.png",
+      "crop_width_px": 1390,
+      "crop_height_px": 340,
+      "printed_region_count": 3,
+      "barline_boundaries_x_px": [
+        38,
+        547,
+        975,
+        1362
+      ],
+      "regions": [
+        {
+          "id": "P018",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            38,
+            0,
+            547,
+            340
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P019",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            547,
+            0,
+            975,
+            340
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P020",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            975,
+            0,
+            1362,
+            340
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 7,
+      "page": 2,
+      "crop_path": "source_crops/system_07.png",
+      "crop_width_px": 1390,
+      "crop_height_px": 360,
+      "printed_region_count": 3,
+      "barline_boundaries_x_px": [
+        36,
+        527,
+        897,
+        1363
+      ],
+      "regions": [
+        {
+          "id": "P021",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            36,
+            0,
+            527,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P022",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            527,
+            0,
+            897,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P023",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            897,
+            0,
+            1363,
+            360
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 8,
+      "page": 2,
+      "crop_path": "source_crops/system_08.png",
+      "crop_width_px": 1390,
+      "crop_height_px": 350,
+      "printed_region_count": 2,
+      "barline_boundaries_x_px": [
+        37,
+        612,
+        1360
+      ],
+      "regions": [
+        {
+          "id": "P024",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            37,
+            0,
+            612,
+            350
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P025",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            612,
+            0,
+            1360,
+            350
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 9,
+      "page": 2,
+      "crop_path": "source_crops/system_09.png",
+      "crop_width_px": 1390,
+      "crop_height_px": 350,
+      "printed_region_count": 2,
+      "barline_boundaries_x_px": [
+        38,
+        759,
+        1361
+      ],
+      "regions": [
+        {
+          "id": "P026",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            38,
+            0,
+            759,
+            350
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P027",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            759,
+            0,
+            1361,
+            350
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    },
+    {
+      "system": 10,
+      "page": 2,
+      "crop_path": "source_crops/system_10.png",
+      "crop_width_px": 1390,
+      "crop_height_px": 410,
+      "printed_region_count": 3,
+      "barline_boundaries_x_px": [
+        40,
+        740,
+        1180,
+        1356
+      ],
+      "regions": [
+        {
+          "id": "P028",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            40,
+            0,
+            740,
+            410
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P029",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            740,
+            0,
+            1180,
+            410
+          ],
+          "review_class": "NORMAL",
+          "flags": [],
+          "features_plain": []
+        },
+        {
+          "id": "P030",
+          "capacity_q": "4",
+          "capacity_plain": "4 quarter-note beats",
+          "kind_plain": "full common-time bar",
+          "evidence_bbox_px": [
+            1180,
+            0,
+            1356,
+            410
+          ],
+          "review_class": "NOTEWORTHY",
+          "flags": [
+            "FINAL_BARLINE"
+          ],
+          "features_plain": [
+            "At the right boundary: final thin and thick strokes"
+          ]
+        }
+      ],
+      "checks": {
+        "crop_boundary_overlay_checked": true,
+        "first_last_barlines_complete": true,
+        "outermost_musical_ink_complete": true
+      }
+    }
+  ],
+  "irregular_checks": [
+    {
+      "where": "System 1, P001",
+      "question_plain": "Does the opening contain a pickup or an incomplete bar?",
+      "answer_plain": "No. Common time and three sharps are printed on both staves. Two successive cross-staff figuration groups occupy the complete opening bar; the initial short rest belongs to the moving voice, not an anacrusis.",
+      "evidence_bbox_px": [
+        164,
+        130,
+        815,
+        430
+      ]
+    },
+    {
+      "where": "All system breaks",
+      "question_plain": "Does any final region lack a closing barline and continue as a split bar?",
+      "answer_plain": "No. Every system closes through both staves; each following system starts a new complete region. Slurs, ties and pedal indications that continue at breaks do not indicate split measures.",
+      "evidence_bbox_px": [
+        0,
+        0,
+        1430,
+        450
+      ]
+    },
+    {
+      "where": "All thirty printed regions",
+      "question_plain": "Are there repeats, endings, route marks, later signatures or an unmeasured cadenza?",
+      "answer_plain": "No. Both pages retain common time and three sharps. The densely beamed cross-staff passages are measured figuration, with no printed cadenza, repeat dots, volta brackets or routing text.",
+      "evidence_bbox_px": [
+        0,
+        0,
+        1430,
+        450
+      ]
+    },
+    {
+      "where": "System 6, P018",
+      "question_plain": "Does the bar retain four beats despite the lower-staff triplet marking?",
+      "answer_plain": "Yes. The upper voice gives four beamed eighth-note attacks, a further eighth-note chord, a quarter-note chord and a final eighth-note chord: two beats plus half a beat plus one beat plus half a beat, totaling four beats. The lower-staff triplet marking does not create an additional physical region.",
+      "evidence_bbox_px": [
+        145,
+        210,
+        548,
+        320
+      ]
+    },
+    {
+      "where": "System 10, P030",
+      "question_plain": "Are the short final attacks and closing strokes an extra partial region?",
+      "answer_plain": "No. The last region is complete: a sixteenth-note chord, sixteenth rest, eighth rest, quarter rest and half rest total four beats in the lower voices. The paired thin and thick closing strokes form one final barline. Fermatas do not add a region.",
+      "evidence_bbox_px": [
+        1180,
+        76,
+        1365,
+        391
+      ]
+    },
+    {
+      "where": "System 3, P008, page 1 x 1167\u20131176 y 919\u2013933",
+      "question_plain": "Does the crop edge exclude essential notation?",
+      "answer_plain": "No. Only the top edge of a clearly identified finger number 5 touches the top boundary. The full-page source preserves the complete fingering; all notes, beams, slurs and other essential notation are within the crop.",
+      "evidence_bbox_px": [
+        1036,
+        0,
+        1047,
+        14
+      ]
+    }
+  ],
+  "count_anomaly_review": {
+    "performed": true,
+    "printed_count_confirmed": 30,
+    "explanation_plain": "Independently counted 2, 3, 4, 4, 4, 3, 3, 2, 2 and 3 regions in systems 1 through 10, totaling 30. Continuous strokes through both staves and their gap establish interior boundaries. Near-coincident upper/lower geometry detections are single skewed barlines, not extra regions. Chord and cross-staff stems are separate from those strokes. Every system has a closing barline; none creates a split bar or pickup. The final thin and thick strokes count together as one closing boundary."
+  },
+  "nonblocking_findings": [
+    {
+      "kind": "FINGERING",
+      "blocks_preparation": false,
+      "system": 3,
+      "page": 1,
+      "region_id": "P008",
+      "evidence_space": "page_px",
+      "evidence_bbox_px": [
+        1166,
+        918,
+        1177,
+        934
+      ],
+      "issue_plain": "The topmost edge of upper-staff finger number 5 touches the crop top at page y 920. The complete numeral remains in the full-page source; no essential notation is clipped."
+    }
+  ],
+  "corrections": []
+}

@@ -1,0 +1,5 @@
+# Additive application erratum 001
+
+P063 Eb2 belongs to the independent bass line B, while G3/Bb3 belong to accompaniment A. The frozen target grouped all three lower-staff pitches in A. Source print_system_20.png shows a separate low whole-note bass with its own downward fermata. Preserve the frozen pitch/onset/duration but assign Eb2 to B, and preserve separate fermatas on M, A and B. This corrects line ownership during application, without changing the historical target or audit.
+
+For split-staff accompaniment chords, serialize the lower member first, retaining each member's printed staff, so the lower member carries the lower beam and the upper member retains its own stem. Restore separately printed dotted-quarter rests, rather than combining them into dotted halves (P030/P054 bass q1.5 followed by dotted-half at q3; P057 bass q1.5 and q3 separate rests). Evidence: print_system_02.png, print_system_10.png, print_system_18.png, print_system_19.png, print_system_20.png. These are notation applications grounded in the frozen source inventory, not padding or new sounded notes.

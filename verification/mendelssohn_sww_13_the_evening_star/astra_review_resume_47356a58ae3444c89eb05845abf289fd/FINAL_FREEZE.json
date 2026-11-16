@@ -1,0 +1,126 @@
+{
+  "schema": "astra_final_freeze.v2",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "stage4_complete": true,
+  "stage5_complete": true,
+  "delivery_ready": true,
+  "primary_xml": "delivery_final/UNVERIFIED_The_Evening_Star.musicxml",
+  "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+  "phase_freezes": {
+    "reviewer/PHASE1_FREEZE.md": "99cc206630abbeb688f852c1d1a73244858e798a64091b7c6ddf6584cf39bedb",
+    "reviewer/phase1_hashes.json": "cabd6222f12674cbee5f940d075ea7e681ac62f5731f51ea978552aaa59f9078",
+    "reviewer/PHASE2_FREEZE.md": "787c3fbfc99b356ddacc86c38d3665d9bfe8a87ae7d325d787c35b73041c1b1c",
+    "reviewer/phase2_hashes.json": "846804f41e8351cfcaac7956b55f26049bc84af33f79e3a75293e939c78ca956",
+    "reviewer/PHASE3_FREEZE.md": "748c4d2d74edd9ef1533a63fcc8cfdf739fa521121884f3c98c7719ccfe46fc0",
+    "reviewer/phase3_hashes.json": "246e481ad7950456237b32243d1926f5a7393fa31d7fadb7d96893e19c4d76da"
+  },
+  "metadata_contract": "reviewed_namecard.v1",
+  "human_outcome": null,
+  "publication_authorized": false,
+  "delivery_issues": [
+    "VIEW-FINGER-SUBSTITUTIONS",
+    "VIEW-SPARSE-RESTS",
+    "VIEW-P031-PHRASE",
+    "VIEW-FOOTNOTE",
+    "SEP-MARKS-LIMIT"
+  ],
+  "human_readiness": {
+    "proper": {
+      "status": "PASS",
+      "evidence": [
+        "validation/final/primary_structure.json"
+      ]
+    },
+    "primary_playback": {
+      "status": "PASS",
+      "evidence": [
+        "validation/final/independent_playback.json",
+        "delivery_final/analysis.json"
+      ]
+    },
+    "viewer_mapping": {
+      "status": "PASS",
+      "evidence": [
+        "validation/final/render_members/report.json",
+        "validation/final/viewer_member_comparison.json"
+      ]
+    },
+    "essential_notation_rendering": {
+      "status": "REVIEW_REQUIRED",
+      "evidence": [
+        "validation/final/render/report.json",
+        "validation/final/focused_visual_recheck.json",
+        "validation/final/render/view_01.png",
+        "validation/final/render/view_02.png",
+        "validation/final/render/view_03.png",
+        "validation/final/render/view_04.png",
+        "validation/final/render/view_05.png",
+        "validation/final/render/view_06.png",
+        "validation/final/render/view_07.png"
+      ],
+      "review_findings": [
+        "VIEW-FINGER-SUBSTITUTIONS",
+        "VIEW-SPARSE-RESTS",
+        "VIEW-P031-PHRASE",
+        "VIEW-FOOTNOTE"
+      ]
+    },
+    "focused_visual_recheck": {
+      "status": "REVIEW_REQUIRED",
+      "evidence": [
+        "validation/final/focused_visual_recheck.json",
+        "validation/final/render/view_01.png",
+        "validation/final/render/view_02.png",
+        "validation/final/render/view_03.png",
+        "validation/final/render/view_04.png",
+        "validation/final/render/view_05.png",
+        "validation/final/render/view_06.png",
+        "validation/final/render/view_07.png"
+      ],
+      "review_findings": [
+        "VIEW-FINGER-SUBSTITUTIONS",
+        "VIEW-SPARSE-RESTS",
+        "VIEW-P031-PHRASE",
+        "VIEW-FOOTNOTE"
+      ]
+    }
+  },
+  "layer_readiness": {
+    "primary_xml_sha256": "7b41f091b9e8287668ac291aecad57f1b76638b6cfa09f169eeb244fd96c85e9",
+    "CORE": {
+      "status": "PASS",
+      "evidence": [
+        "validation/final/layer_roundtrip.json"
+      ]
+    },
+    "MARKS": {
+      "status": "LIMITED",
+      "review_findings": [
+        "SEP-MARKS-LIMIT"
+      ],
+      "evidence": [
+        "validation/final/marks_fidelity.json",
+        "validation/final/exports.json"
+      ]
+    },
+    "ROUTE": {
+      "status": "PASS",
+      "evidence": [
+        "delivery_final/ROUTE.sep",
+        "validation/final/independent_playback.json"
+      ]
+    },
+    "ENGRAVING": {
+      "status": "REVIEW_REQUIRED",
+      "review_findings": [
+        "VIEW-FINGER-SUBSTITUTIONS",
+        "VIEW-SPARSE-RESTS",
+        "VIEW-P031-PHRASE",
+        "VIEW-FOOTNOTE"
+      ],
+      "evidence": [
+        "validation/final/focused_visual_recheck.json"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Additive application erratum 002 — unprinted silence carriers
+
+The production renderer synthesizes visible rests for forward-only gaps at P031/P055 (seen in marked_draft_render/view_04.png and view_07.png). Use explicit print-object="no" rest carriers for the frozen unprinted-silence intervals instead: P001 melody q0–3, P030/P054 accompaniment q1.5–6, P031/P055 accompaniment q0–3. These remain silent, invisible timing carriers, not printed rests or new musical lines. Preserve every target pitch/onset/duration. Source evidence: print_system_01.png, print_system_10.png, print_system_11.png, print_system_18.png, print_system_19.png. Recheck the production render and exact timing after application.
+
+Accompaniment eighth rests retain the staff of the following first accompaniment member at P001 and P019; source images show the upper-lane rests before the upper-only figures. P021 final fingering stack spans the lower Bb3 q5 (1), F4 q5.5 (2), Ab4 q5.5 (3), rather than three chord members at q5.5. Source print_system_07.png binds the anchors. Frozen historical files remain unchanged.

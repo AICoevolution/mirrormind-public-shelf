@@ -1,0 +1,9 @@
+# Phase 2 freeze
+
+Reader audit complete for 73 physical bars and all three original readers. Retained Phase1 and P001–P039 audit bytes unchanged; this continuation independently inspected P040–P073. All 2215 real priority IDs have answers, including 1221 preserved answers and994 additional answers. The completed finite audit ledger contains438 correspondence/MARKS/ROUTE units, covering219 reader/bar pairs. Original XML technical identity is bound by reader_xml_binding_check.json; printed correspondence, omissions, marks and route are in each unit’s inspection evidence and print transcriptions.
+
+Reader agreements were checked against print, not accepted by vote. Failed controls remain in controls_assessment.json. Clef misreading, serialized cross-staff accompaniment, duration inflation, missing events, phantom rests, false articulations, lost pedal/fingers/text, and slur ownership errors are musical correction findings. No physical remap is required. No repeat/navigation is printed; final barlineP073 is light-heavy.
+
+phase2_audit_final_reconciliation.json takes precedence for P068-toP069 slur continuation and enumerated omitted/uncertain marks. Retain earlier P007–P009 slur addendum precedence. Phase1 MARKS/ROUTE inventory was reconciled with these reader findings; uncertainties are preserved in phase2_human_attention.json, never treated as human approval. Exact event/voice timing and notehead ownership must be checked against the candidate independently in Phase3.
+
+Evidence: priority_answers.json; reader_correspondence_check.json; controls_assessment.json; phase2_audit_complete.json; phase2_human_attention.json; phase2_completion_validation.json; all linked inspection/transcription/print files; unchanged phase2_hashes.json. Hash closure is phase2_artifacts.json. No candidate, ensemble or later-phase request was accessed before this freeze.

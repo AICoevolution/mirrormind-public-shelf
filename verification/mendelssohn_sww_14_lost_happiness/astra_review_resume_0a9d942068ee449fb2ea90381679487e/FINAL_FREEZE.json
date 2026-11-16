@@ -1,0 +1,136 @@
+{
+  "schema": "astra_final_freeze.v2",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "stage4_complete": true,
+  "stage5_complete": true,
+  "delivery_ready": true,
+  "primary_xml": "delivery_final/UNVERIFIED_Lost_Happiness.musicxml",
+  "primary_xml_sha256": "9e1524a242f7be4c426640003b25d240984ca6cb8628280f3a2a0bce86fafe9b",
+  "human_outcome": null,
+  "publication_authorized": false,
+  "metadata_contract": "reviewed_namecard.v1",
+  "delivery_contract": "omr_review_delivery.v2",
+  "phase_freezes": {
+    "reviewer/PHASE1_FREEZE.md": "e32a5512748be642b6569efcac54cfdadb873fea5a839cd59d9137a1439cfba9",
+    "reviewer/PHASE2_FREEZE.md": "2718340449a0f4c41ed2393d11ac35f2662f17bb3cbdca9f453387f0dc179db3",
+    "reviewer/PHASE3_FREEZE.md": "88aefd0f710ee26470fc9507fb685620aa8200b293f3cf0be5220afe8429a2bf"
+  },
+  "human_readiness": {
+    "proper": {
+      "status": "PASS",
+      "evidence": [
+        "primary_assessment_v1.json"
+      ]
+    },
+    "primary_playback": {
+      "status": "PASS",
+      "evidence": [
+        "validation/playback_v2.json",
+        "delivery_final/analysis.json"
+      ]
+    },
+    "viewer_mapping": {
+      "status": "PASS",
+      "evidence": [
+        "validation/production_v1/report.json",
+        "validation/production_spec_v1.json"
+      ]
+    },
+    "essential_notation_rendering": {
+      "status": "REVIEW_REQUIRED",
+      "evidence": [
+        "validation/essential_render_v1/report.json",
+        "validation/production_v1/report.json",
+        "validation/focused_visual_review.json"
+      ],
+      "review_findings": [
+        "VIEW-RESTS",
+        "VIEW-WORDS",
+        "VIEW-FINGERINGS"
+      ]
+    },
+    "focused_visual_recheck": {
+      "status": "REVIEW_REQUIRED",
+      "evidence": [
+        "validation/focused_visual_review.json",
+        "validation/production_v1/detail_01.png",
+        "validation/production_v1/detail_02.png",
+        "validation/production_v1/detail_03.png",
+        "validation/production_v1/detail_04.png",
+        "validation/production_v1/detail_05.png",
+        "validation/production_v1/detail_06.png"
+      ],
+      "review_findings": [
+        "VIEW-RESTS",
+        "VIEW-WORDS",
+        "VIEW-FINGERINGS"
+      ]
+    }
+  },
+  "layer_readiness": {
+    "primary_xml_sha256": "9e1524a242f7be4c426640003b25d240984ca6cb8628280f3a2a0bce86fafe9b",
+    "CORE": {
+      "status": "PASS",
+      "evidence": [
+        "validation/roundtrip_v1/report.json"
+      ]
+    },
+    "MARKS": {
+      "status": "LIMITED",
+      "evidence": [
+        "validation/marks_projection_review.json",
+        "validation/notation_payload_roundtrip.json"
+      ],
+      "review_findings": [
+        "SEP-MARKS-LIMIT"
+      ]
+    },
+    "ROUTE": {
+      "status": "PASS",
+      "evidence": [
+        "validation/route_roundtrip.json",
+        "validation/notation_payload_roundtrip.json"
+      ]
+    },
+    "ENGRAVING": {
+      "status": "REVIEW_REQUIRED",
+      "evidence": [
+        "validation/focused_visual_review.json"
+      ],
+      "review_findings": [
+        "VIEW-RESTS",
+        "VIEW-WORDS",
+        "VIEW-FINGERINGS"
+      ]
+    }
+  },
+  "delivery_issues": [
+    "SEP-MARKS-LIMIT",
+    "VIEW-RESTS",
+    "VIEW-WORDS",
+    "VIEW-FINGERINGS"
+  ],
+  "unresolved_questions": [
+    "cf8bdf15ff87",
+    "b105cf2bb583",
+    "6514b201d0a9",
+    "3c44ca8a35f9",
+    "f5e3f8d13b37",
+    "01c16394882d",
+    "943d4e37b4c5",
+    "PHRASE-042",
+    "RHYTHM-055-059",
+    "PHRASE-056",
+    "PHRASE-060",
+    "FINGER-SUB",
+    "FINGER-MEMBERS",
+    "FINGER-UNCONFIRMED",
+    "CHORD-007",
+    "WEDGE-ANCHORS",
+    "HAND-TEXT",
+    "SEP-MARKS-LIMIT",
+    "VIEW-RESTS",
+    "VIEW-WORDS",
+    "VIEW-FINGERINGS"
+  ]
+}

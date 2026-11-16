@@ -1,0 +1,124 @@
+{
+  "schema": "astra_final_freeze.v2",
+  "status": "UNVERIFIED_READY_FOR_HUMAN_REVIEW",
+  "stage4_complete": true,
+  "stage5_complete": true,
+  "delivery_ready": true,
+  "primary_xml": "delivery_final/UNVERIFIED_The_Poets_Harp_v5.musicxml",
+  "primary_xml_sha256": "54c2025eb4cfc1c1526e1416108f46e6ab7e0a71669ab17463b16d26a98a295e",
+  "metadata_contract": "reviewed_namecard.v1",
+  "delivery_contract": "omr_review_delivery.v2",
+  "human_outcome": null,
+  "publication_authorized": false,
+  "delivery_issues": [
+    "DELIVERY-SEP-MARKS",
+    "VIEW-P014-TIE",
+    "VIEW-P032-REST",
+    "VIEW-FINGER-ALIGNMENT",
+    "VIEW-P056-SWELL",
+    "VIEW-CROSS-STAFF-PHRASES",
+    "VIEW-DIRECTION-PLACEMENT",
+    "VIEW-EDITORIAL-CREDITS"
+  ],
+  "human_readiness": {
+    "proper": {
+      "status": "PASS",
+      "evidence": [
+        "validation/primary_structure_v5.json",
+        "validation/print_member_application_v5.json"
+      ]
+    },
+    "primary_playback": {
+      "status": "PASS",
+      "evidence": [
+        "validation/primary_playback_v5.json",
+        "delivery_final/analysis.json"
+      ]
+    },
+    "viewer_mapping": {
+      "status": "PASS",
+      "evidence": [
+        "validation/viewer_mapping_v5.json",
+        "validation/production_render_v5/report.json"
+      ]
+    },
+    "essential_notation_rendering": {
+      "status": "REVIEW_REQUIRED",
+      "review_findings": [
+        "VIEW-P014-TIE",
+        "VIEW-P032-REST",
+        "VIEW-FINGER-ALIGNMENT",
+        "VIEW-P056-SWELL",
+        "VIEW-CROSS-STAFF-PHRASES",
+        "VIEW-DIRECTION-PLACEMENT",
+        "VIEW-EDITORIAL-CREDITS"
+      ],
+      "evidence": [
+        "validation/essential_notation_rendering.json",
+        "human_attention.json",
+        "validation/production_render_v5/report.json"
+      ]
+    },
+    "focused_visual_recheck": {
+      "status": "REVIEW_REQUIRED",
+      "review_findings": [
+        "VIEW-P014-TIE",
+        "VIEW-P032-REST",
+        "VIEW-FINGER-ALIGNMENT",
+        "VIEW-P056-SWELL",
+        "VIEW-CROSS-STAFF-PHRASES",
+        "VIEW-DIRECTION-PLACEMENT",
+        "VIEW-EDITORIAL-CREDITS"
+      ],
+      "evidence": [
+        "validation/focused_visual_recheck.json",
+        "human_attention.json"
+      ]
+    }
+  },
+  "layer_readiness": {
+    "primary_xml_sha256": "54c2025eb4cfc1c1526e1416108f46e6ab7e0a71669ab17463b16d26a98a295e",
+    "CORE": {
+      "status": "PASS",
+      "evidence": [
+        "validation/layers_v5/layer_checks.json",
+        "validation/anchored_notation_roundtrip_v5.json",
+        "voice_topology.json"
+      ],
+      "scope": "Exact sounding rebuild, actual Apply including member ties and anchored payloads. Raw bracket-projection warnings are notation projection limits, not missing CORE timing."
+    },
+    "MARKS": {
+      "status": "LIMITED",
+      "review_findings": [
+        "DELIVERY-SEP-MARKS"
+      ],
+      "evidence": [
+        "validation/layers_v5/layer_checks.json",
+        "validation/anchored_notation_roundtrip_v5.json"
+      ]
+    },
+    "ROUTE": {
+      "status": "PASS",
+      "evidence": [
+        "delivery_final/route_export.json",
+        "validation/layers_v5/layer_checks.json"
+      ]
+    },
+    "ENGRAVING": {
+      "status": "REVIEW_REQUIRED",
+      "review_findings": [
+        "VIEW-P014-TIE",
+        "VIEW-P032-REST",
+        "VIEW-FINGER-ALIGNMENT",
+        "VIEW-P056-SWELL",
+        "VIEW-CROSS-STAFF-PHRASES",
+        "VIEW-DIRECTION-PLACEMENT",
+        "VIEW-EDITORIAL-CREDITS"
+      ],
+      "evidence": [
+        "validation/focused_visual_recheck.json",
+        "human_attention.json"
+      ]
+    }
+  }
+}
